@@ -148,8 +148,9 @@ document.addEventListener("DOMContentLoaded", () => {
   function initScrollAnimation() {
     if (scrollTimeline) return;
 
-    // Enable vertical page scrolling ONLY after entrance animation completes
+    // Unlock scrolling only after the entrance and its scroll triggers are ready.
     body.style.overflowY = "auto";
+    lenis.start();
 
 
     scrollTimeline = gsap.timeline({
@@ -157,7 +158,7 @@ document.addEventListener("DOMContentLoaded", () => {
         trigger: restaurantTransition,
         start: "top top",
         end: "bottom bottom",
-        scrub: 1,
+        scrub: true,
 
         anticipatePin: 1,
         invalidateOnRefresh: true
@@ -176,6 +177,9 @@ document.addEventListener("DOMContentLoaded", () => {
       opacity: 0
     });
 
+    // The gate, fade, and zoom are all driven by the same scroll progress so
+    // reversing or speeding up the scroll immediately reverses/speeds them too.
+    gsap.set([doorLeft, doorRight], { rotationY: 0 });
     scrollTimeline
       .to(doorLeft, {
         rotationY: 80,
@@ -201,7 +205,6 @@ document.addEventListener("DOMContentLoaded", () => {
         opacity: 0,
         ease: "none"
       }, 0.75)
-
       .to(restaurantInterior, {
         opacity: 1,
         yPercent: 0,
@@ -615,6 +618,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function runRestaurantTransition() {
     if (isAnimating || isAnimated) return;
     isAnimating = true;
+    body.style.overflowY = "hidden";
+    lenis.stop();
 
     // Create synchronized GSAP Timeline for Entrance
     const tl = gsap.timeline({
@@ -648,11 +653,13 @@ document.addEventListener("DOMContentLoaded", () => {
     tl.to(navLogo, {
       rotationY: 360,
       duration: 1.4,
-      scale: 2.5,
+      scale: 1,
       ease: "power2.inOut",
       onUpdate: function () {
         if (this.progress() >= 0.5 && !navLogo.dataset.swapped) {
-          navLogo.src = "assets/optimized/hotel/logo.webp";
+          navLogo.removeAttribute("srcset");
+          navLogo.removeAttribute("sizes");
+          navLogo.src = "assets/optimized/hotel/logo-navbar.webp";
           navLogo.classList.add("restaurant-logo-swapped");
           navLogo.dataset.swapped = "true";
         }

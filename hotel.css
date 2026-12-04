@@ -184,15 +184,16 @@ body.restaurant-active .navbar .nav-toggle.open span {
    NAVBAR LOGO SIZES (SEPARATE SETTINGS FOR BOTH LOGOS)
    ========================================================= */
 
-/* 1. Sagar Tarang Logo (Before Swap - Original Unchanged Size) */
+/* Keep the restaurant navbar logo aligned with the shared 80px navbar logo. */
 #navLogo {
   width: 80px;
   height: 80px;
+  object-fit: contain;
 }
 
-/* 2. Restaurant Coconut Tree Logo - logo.png (After Swap) */
+/* The restaurant mark has been cropped to its artwork; keep it larger than the resort mark. */
 #navLogo.restaurant-logo-swapped {
-  width: 80px;
+  width: 120px;
   height: 80px;
   object-fit: contain;
 }
