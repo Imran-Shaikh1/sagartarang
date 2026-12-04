@@ -11,13 +11,15 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap"></noscript>
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="style.css?v=1.5">
-  <link rel="stylesheet" href="hotel.css?v=1.5">
+  <link rel="stylesheet" href="style.min.css?v=2.0.0">
+  <link rel="stylesheet" href="hotel.min.css?v=2.0.0">
+  <link rel="preload" href="fonts/font-1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/optimized/hotel/background.webp" fetchpriority="high">
 </head>
 
 <body class="hotel-page-body" id="hotelBody">
@@ -26,7 +28,7 @@
   <header class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html" class="logo" id="logoLink">
-        <img class="logo-img" id="navLogo" src="assets/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo">
+        <img class="logo-img" id="navLogo" src="assets/optimized/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo" width="1470" height="928" srcset="assets/optimized/ST-LOGO-1-600w.webp 600w, assets/optimized/ST-LOGO-1-1100w.webp 1100w, assets/optimized/ST-LOGO-1.webp 1470w" sizes="80px" loading="eager" decoding="async">
       </a>
 
       <nav class="nav-links" id="navLinks">
@@ -66,10 +68,10 @@
           </div>
 
           <div class="door-panel door-left" id="doorLeft">
-            <img src="assets/hotel/door image.png" alt="Restaurant Door Left" class="door-img door-img-left">
+            <img src="assets/optimized/hotel/door-image.webp" alt="Restaurant Door Left" class="door-img door-img-left" width="2200" height="2057" srcset="assets/optimized/hotel/door-image-600w.webp 600w, assets/optimized/hotel/door-image-1100w.webp 1100w, assets/optimized/hotel/door-image.webp 2200w" sizes="(max-width: 768px) 90vw, 55vw" loading="eager" fetchpriority="high" decoding="sync">
           </div>
           <div class="door-panel door-right" id="doorRight">
-            <img src="assets/hotel/door image.png" alt="Restaurant Door Right" class="door-img door-img-right">
+            <img src="assets/optimized/hotel/door-image.webp" alt="Restaurant Door Right" class="door-img door-img-right" width="2200" height="2057" srcset="assets/optimized/hotel/door-image-600w.webp 600w, assets/optimized/hotel/door-image-1100w.webp 1100w, assets/optimized/hotel/door-image.webp 2200w" sizes="(max-width: 768px) 90vw, 55vw" loading="lazy" decoding="async">
           </div>
 
           <!-- Right side text -->
@@ -90,7 +92,7 @@
       </div>
       <!-- Restaurant Interior Image -->
       <div class="restaurant-interior" id="restaurantInterior">
-        <img src="assets/hotel/Food/interior/hotel_interior.png" alt="The Sólt Project restaurant interior">
+        <img src="assets/optimized/hotel/Food/interior/hotel_interior.webp" alt="The Sólt Project restaurant interior" width="1068" height="515" srcset="assets/optimized/hotel/Food/interior/hotel_interior-600w.webp 600w, assets/optimized/hotel/Food/interior/hotel_interior.webp 1068w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
       </div>
     </div>
   </main>
@@ -126,8 +128,8 @@
       <!-- Left Image Column -->
       <div class="reference-image-card" id="referenceImgCard">
         <div class="reference-image-wrapper">
-          <img src="assets/food/desert/modal.webp" alt="Kokan's Tandalache Modak" class="reference-img"
-            id="referenceImg">
+          <img src="assets/optimized/food/desert/modal.webp" alt="Kokan's Tandalache Modak" class="reference-img"
+            id="referenceImg" width="2200" height="1466" srcset="assets/optimized/food/desert/modal-600w.webp 600w, assets/optimized/food/desert/modal-1100w.webp 1100w, assets/optimized/food/desert/modal.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
         </div>
       </div>
 
@@ -165,8 +167,8 @@
       <!-- Right Image Column -->
       <div class="philosophy-image-card" id="philosophyImgCard">
         <div class="philosophy-image-wrapper">
-          <img src="assets/hotel/Food/Appetiser/honey-prawns.webp" alt="Rooted in a simpler way of life - Honey Prawns"
-            class="philosophy-img" id="philosophyImg">
+          <img src="assets/optimized/hotel/Food/Appetiser/honey-prawns.webp" alt="Rooted in a simpler way of life - Honey Prawns"
+            class="philosophy-img" id="philosophyImg" width="1464" height="2200" srcset="assets/optimized/hotel/Food/Appetiser/honey-prawns-600w.webp 600w, assets/optimized/hotel/Food/Appetiser/honey-prawns-1100w.webp 1100w, assets/optimized/hotel/Food/Appetiser/honey-prawns.webp 1464w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
         </div>
       </div>
 
@@ -191,7 +193,7 @@
         <!-- Left Column: Big Card (Seafood Chowder) -->
         <div class="kitchen-big-card" id="kitchenBigCard">
           <div class="kitchen-img-wrapper big-img-wrapper">
-            <img src="assets/hotel/Food/webp/a.webp" alt="Seafood Chowder" class="kitchen-img big-kitchen-img">
+            <img src="assets/optimized/hotel/Food/webp/a.webp" alt="Seafood Chowder" class="kitchen-img big-kitchen-img" width="1467" height="2200" srcset="assets/optimized/hotel/Food/webp/a-600w.webp 600w, assets/optimized/hotel/Food/webp/a-1100w.webp 1100w, assets/optimized/hotel/Food/webp/a.webp 1467w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
           </div>
           <h3 class="kitchen-item-title" id="kitchenItem1Title">SEAFOOD CHOWDER</h3>
           <p class="kitchen-item-desc" id="kitchenItem1Desc">Creamy seafood chowder with fresh coastal flavors and
@@ -204,7 +206,7 @@
           <!-- Top Small Card: Dynamite Shrimp -->
           <div class="kitchen-small-card" id="kitchenCardTop">
             <div class="kitchen-img-wrapper small-img-wrapper">
-              <img src="assets/hotel/Food/webp/b.webp" alt="Dynamite Shrimp" class="kitchen-img rotated-kitchen-img">
+              <img src="assets/optimized/hotel/Food/webp/b.webp" alt="Dynamite Shrimp" class="kitchen-img rotated-kitchen-img" width="2200" height="1470" srcset="assets/optimized/hotel/Food/webp/b-600w.webp 600w, assets/optimized/hotel/Food/webp/b-1100w.webp 1100w, assets/optimized/hotel/Food/webp/b.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             </div>
             <h3 class="kitchen-item-title" id="kitchenItem2Title">DYNAMITE SHRIMP</h3>
             <p class="kitchen-item-desc" id="kitchenItem2Desc">Crispy shrimp tossed in a creamy, spicy sauce with a bold
@@ -214,7 +216,7 @@
           <!-- Bottom Small Card: Tambda Rassa Taco -->
           <div class="kitchen-small-card" id="kitchenCardBottom">
             <div class="kitchen-img-wrapper small-img-wrapper">
-              <img src="assets/hotel/Food/webp/c.webp" alt="Tambda Rassa Taco" class="kitchen-img rotated-kitchen-img">
+              <img src="assets/optimized/hotel/Food/webp/c.webp" alt="Tambda Rassa Taco" class="kitchen-img rotated-kitchen-img" width="2200" height="1470" srcset="assets/optimized/hotel/Food/webp/c-600w.webp 600w, assets/optimized/hotel/Food/webp/c-1100w.webp 1100w, assets/optimized/hotel/Food/webp/c.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             </div>
             <h3 class="kitchen-item-title" id="kitchenItem3Title">TAMBDA RASSA TACO</h3>
             <p class="kitchen-item-desc" id="kitchenItem3Desc">A bold Konkani-inspired taco filled with spicy, flavorful
@@ -236,7 +238,7 @@
     <div class="interior-reveal-stage">
 
       <div class="interior-reveal-image" id="interiorRevealImage">
-        <img src="assets/hotel/Food/interior/hotel-interior1.webp" alt="The Sólt Project restaurant interior">
+        <img src="assets/optimized/hotel/Food/interior/hotel-interior1.webp" alt="The Sólt Project restaurant interior" width="2200" height="1509" srcset="assets/optimized/hotel/Food/interior/hotel-interior1-600w.webp 600w, assets/optimized/hotel/Food/interior/hotel-interior1-1100w.webp 1100w, assets/optimized/hotel/Food/interior/hotel-interior1.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
       </div>
 
     </div>
@@ -1309,9 +1311,9 @@
   <!-- Footer Section -->
   <section class="page-6" id="page-6">
     <div>
-      <img class="end-img" src="assets/end.webp" alt="Coastal view footer image" loading="lazy">
+      <img class="end-img" src="assets/optimized/end.webp" alt="Coastal view footer image" loading="lazy" width="1448" height="1086" srcset="assets/optimized/end-600w.webp 600w, assets/optimized/end-1100w.webp 1100w, assets/optimized/end.webp 1448w" sizes="(max-width: 768px) 100vw, 50vw" decoding="async">
     </div>
-    <img class="end" src="assets/name.png" alt="Sagartarang logo text">
+    <img class="end" src="assets/optimized/name.webp" alt="Sagartarang logo text" width="1162" height="215" srcset="assets/optimized/name-600w.webp 600w, assets/optimized/name-1100w.webp 1100w, assets/optimized/name.webp 1162w" sizes="80px" loading="lazy" decoding="async">
 
     <div class="end-contact">
       <p>
@@ -1355,10 +1357,10 @@
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
 
   <!-- Global Navbar JS -->
-  <script src="script.js?v=1.3"></script>
+  <script src="script.min.js?v=2.0.0"></script>
 
   <!-- Restaurant Animation Script -->
-  <script src="hotel.js?v=1.5"></script>
+  <script src="hotel.min.js?v=2.0.0"></script>
 
   <!-- Floating Contact Buttons (WhatsApp & Call) -->
   <div class="floating-contact" aria-label="Quick contact options">

@@ -652,7 +652,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ease: "power2.inOut",
       onUpdate: function () {
         if (this.progress() >= 0.5 && !navLogo.dataset.swapped) {
-          navLogo.src = "assets/hotel/logo.png";
+          navLogo.src = "assets/optimized/hotel/logo.webp";
           navLogo.classList.add("restaurant-logo-swapped");
           navLogo.dataset.swapped = "true";
         }

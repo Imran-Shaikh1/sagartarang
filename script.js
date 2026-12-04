@@ -12,8 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const container = document.getElementById('youtubeVideoContainer');
     if (container) {
       container.innerHTML = `
-        <video controls poster="assets/resort image.webp" style="width:100%; height:100%; object-fit:cover; display:block;">
-          <source src="assets/hero-video.mp4" type="video/mp4">
+        <video controls poster="assets/optimized/resort-image.webp" style="width:100%; height:100%; object-fit:cover; display:block;">
+          <source src="assets/optimized/hero-video.mp4" type="video/mp4">
         </video>
       `;
     }
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
   if (navbar) {
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
   }
 
@@ -178,19 +178,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
 const fadeElements = document.querySelectorAll('.fade-up');
 
-function checkScroll() {
-  fadeElements.forEach((element) => {
-    const triggerPoint = window.innerHeight * 0.85;
-    const elementTop = element.getBoundingClientRect().top;
+if ('IntersectionObserver' in window) {
+  const fadeObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -15% 0px' });
 
-    if (elementTop < triggerPoint) {
-      element.classList.add('show');
-    }
-  });
+  fadeElements.forEach((element) => fadeObserver.observe(element));
+} else {
+  fadeElements.forEach((element) => element.classList.add('show'));
 }
 
-window.addEventListener('scroll', checkScroll);
-
+if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
 gsap.registerPlugin(ScrollTrigger);
 
 /* scroll down text animation and click scroll */
@@ -210,7 +213,6 @@ if (scrollText) {
   
   heroTimeline.from(".hero-text", {
     y: 100,
-    opacity: 0,
     duration: 1.5,
     ease: "power3.out"
   });
@@ -234,7 +236,6 @@ if (scrollText) {
   /* fallback hero text animation if scroll down element is missing */
   gsap.from(".hero-text", {
     y: 100,
-    opacity: 0,
     duration: 1.5,
     ease: "power3.out"
   });
@@ -423,4 +424,5 @@ if (document.querySelector(".attraction-card")) {
 }
 
 
-// Note: Booking submission and availability engine are fully managed in booking.js
+// Note: Booking submission and availability engine are fully managed in booking.js
+}

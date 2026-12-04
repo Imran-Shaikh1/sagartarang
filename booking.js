@@ -1,3 +1,13 @@
+const optimizedImageMetadata = Object.freeze({"assets/optimized/Room Images/Ac Double Bed/IMG_9693.webp":{"width":1237,"height":2200,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9693-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9693-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9693.webp 1237w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Ac Double Bed/IMG_9694.webp":{"width":1237,"height":2200,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9694-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9694-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9694.webp 1237w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Ac Double Bed/IMG_9695.webp":{"width":1237,"height":2200,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9695-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9695-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9695.webp 1237w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Ac Double Bed/IMG_9696.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9696-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9696-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9696.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Ac Double Bed/IMG_9697.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9697-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9697-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9697.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Ac Double Bed/IMG_9698.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9698-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9698-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9698.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Ac Double Bed/IMG_9699.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9699-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9699-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9699.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Executive Deluxe/1.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Executive%20Deluxe/1-600w.webp 600w, assets/optimized/Room%20Images/Executive%20Deluxe/1-1100w.webp 1100w, assets/optimized/Room%20Images/Executive%20Deluxe/1.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Executive Deluxe/2.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Executive%20Deluxe/2-600w.webp 600w, assets/optimized/Room%20Images/Executive%20Deluxe/2-1100w.webp 1100w, assets/optimized/Room%20Images/Executive%20Deluxe/2.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Executive Deluxe/3.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Executive%20Deluxe/3-600w.webp 600w, assets/optimized/Room%20Images/Executive%20Deluxe/3-1100w.webp 1100w, assets/optimized/Room%20Images/Executive%20Deluxe/3.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Executive Deluxe/4.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Executive%20Deluxe/4-600w.webp 600w, assets/optimized/Room%20Images/Executive%20Deluxe/4-1100w.webp 1100w, assets/optimized/Room%20Images/Executive%20Deluxe/4.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Executive Deluxe/5.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Executive%20Deluxe/5-600w.webp 600w, assets/optimized/Room%20Images/Executive%20Deluxe/5-1100w.webp 1100w, assets/optimized/Room%20Images/Executive%20Deluxe/5.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Garden Facing/IMG_9490.webp":{"width":1650,"height":2200,"srcset":"assets/optimized/Room%20Images/Garden%20Facing/IMG_9490-600w.webp 600w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9490-1100w.webp 1100w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9490.webp 1650w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Garden Facing/IMG_9491.webp":{"width":1650,"height":2200,"srcset":"assets/optimized/Room%20Images/Garden%20Facing/IMG_9491-600w.webp 600w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9491-1100w.webp 1100w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9491.webp 1650w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Garden Facing/IMG_9492.webp":{"width":1650,"height":2200,"srcset":"assets/optimized/Room%20Images/Garden%20Facing/IMG_9492-600w.webp 600w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9492-1100w.webp 1100w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9492.webp 1650w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Sea side Deluxe/1.webp":{"width":1600,"height":900,"srcset":"assets/optimized/Room%20Images/Sea%20side%20Deluxe/1-600w.webp 600w, assets/optimized/Room%20Images/Sea%20side%20Deluxe/1-1100w.webp 1100w, assets/optimized/Room%20Images/Sea%20side%20Deluxe/1.webp 1600w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Sea side Deluxe/2.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Sea%20side%20Deluxe/2-600w.webp 600w, assets/optimized/Room%20Images/Sea%20side%20Deluxe/2-1100w.webp 1100w, assets/optimized/Room%20Images/Sea%20side%20Deluxe/2.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Super deluxe website/1.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Super%20deluxe%20website/1-600w.webp 600w, assets/optimized/Room%20Images/Super%20deluxe%20website/1-1100w.webp 1100w, assets/optimized/Room%20Images/Super%20deluxe%20website/1.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Super deluxe website/2.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Super%20deluxe%20website/2-600w.webp 600w, assets/optimized/Room%20Images/Super%20deluxe%20website/2-1100w.webp 1100w, assets/optimized/Room%20Images/Super%20deluxe%20website/2.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Super deluxe website/3.webp":{"width":1237,"height":2200,"srcset":"assets/optimized/Room%20Images/Super%20deluxe%20website/3-600w.webp 600w, assets/optimized/Room%20Images/Super%20deluxe%20website/3-1100w.webp 1100w, assets/optimized/Room%20Images/Super%20deluxe%20website/3.webp 1237w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Super deluxe website/4.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Super%20deluxe%20website/4-600w.webp 600w, assets/optimized/Room%20Images/Super%20deluxe%20website/4-1100w.webp 1100w, assets/optimized/Room%20Images/Super%20deluxe%20website/4.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/Room Images/Super deluxe website/5.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/Room%20Images/Super%20deluxe%20website/5-600w.webp 600w, assets/optimized/Room%20Images/Super%20deluxe%20website/5-1100w.webp 1100w, assets/optimized/Room%20Images/Super%20deluxe%20website/5.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/resort-image.webp":{"width":1897,"height":915,"srcset":"assets/optimized/resort-image-600w.webp 600w, assets/optimized/resort-image-1100w.webp 1100w, assets/optimized/resort-image.webp 1897w","sizes":"(max-width: 768px) 90vw, 45vw"}});
+const applyOptimizedImageMetadata = (image, source) => {
+  const metadata = optimizedImageMetadata[source];
+  if (!metadata) return;
+  image.width = metadata.width;
+  image.height = metadata.height;
+  if (metadata.srcset) image.srcset = metadata.srcset;
+  image.sizes = metadata.sizes;
+};
+
 // ============================================================================
 // SAGARTARANG BEACH RESORT — BOOKING PAGE
 // 12-PHYSICAL-ROOM AVAILABILITY ENGINE
@@ -60,49 +70,49 @@ document.addEventListener('DOMContentLoaded', () => {
 
         'Garden Facing': [
 
-            'assets/Room Images/Garden Facing/IMG_9490.WEBP',
+            'assets/optimized/Room Images/Garden Facing/IMG_9490.webp',
 
-            'assets/Room Images/Garden Facing/IMG_9491.WEBP',
+            'assets/optimized/Room Images/Garden Facing/IMG_9491.webp',
 
-            'assets/Room Images/Garden Facing/IMG_9492.WEBP'
+            'assets/optimized/Room Images/Garden Facing/IMG_9492.webp'
 
         ],
 
 
         'AC Double Bed Room': [
-            'assets/Room Images/Ac Double Bed/IMG_9698.webp',
-            'assets/Room Images/Ac Double Bed/IMG_9696.webp',
-            'assets/Room Images/Ac Double Bed/IMG_9693.webp',
-            'assets/Room Images/Ac Double Bed/IMG_9694.webp',
-            'assets/Room Images/Ac Double Bed/IMG_9695.webp',
-            'assets/Room Images/Ac Double Bed/IMG_9697.webp',
-            'assets/Room Images/Ac Double Bed/IMG_9699.webp'
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9698.webp',
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9696.webp',
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9693.webp',
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9694.webp',
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9695.webp',
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9697.webp',
+            'assets/optimized/Room Images/Ac Double Bed/IMG_9699.webp'
         ],
 
 
         'Executive Deluxe': [
-            'assets/Room Images/Executive Deluxe/1.webp',
-            'assets/Room Images/Executive Deluxe/2.webp',
-            'assets/Room Images/Executive Deluxe/3.webp',
-            'assets/Room Images/Executive Deluxe/4.webp',
-            'assets/Room Images/Executive Deluxe/5.webp'
+            'assets/optimized/Room Images/Executive Deluxe/1.webp',
+            'assets/optimized/Room Images/Executive Deluxe/2.webp',
+            'assets/optimized/Room Images/Executive Deluxe/3.webp',
+            'assets/optimized/Room Images/Executive Deluxe/4.webp',
+            'assets/optimized/Room Images/Executive Deluxe/5.webp'
         ],
 
 
         'Super Deluxe': [
-            'assets/Room Images/Super deluxe website/1.webp',
-            'assets/Room Images/Super deluxe website/2.webp',
-            'assets/Room Images/Super deluxe website/3.webp',
-            'assets/Room Images/Super deluxe website/4.webp',
-            'assets/Room Images/Super deluxe website/5.webp'
+            'assets/optimized/Room Images/Super deluxe website/1.webp',
+            'assets/optimized/Room Images/Super deluxe website/2.webp',
+            'assets/optimized/Room Images/Super deluxe website/3.webp',
+            'assets/optimized/Room Images/Super deluxe website/4.webp',
+            'assets/optimized/Room Images/Super deluxe website/5.webp'
         ],
 
 
         'Sea Side Deluxe': [
 
-            'assets/Room Images/Sea side Deluxe/1.webp',
+            'assets/optimized/Room Images/Sea side Deluxe/1.webp',
 
-            'assets/Room Images/Sea side Deluxe/2.webp',
+            'assets/optimized/Room Images/Sea side Deluxe/2.webp',
 
 
 
@@ -114,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Fallback image if an image cannot load.
 
     const fallbackImage =
-        'assets/resort image.webp';
+        'assets/optimized/resort-image.webp';
 
 
 
@@ -172,7 +182,7 @@ document.addEventListener('DOMContentLoaded', () => {
         carouselTrack.innerHTML = '';
 
 
-        images.forEach((imgSrc) => {
+        images.forEach((imgSrc, index) => {
 
             const slide =
                 document.createElement('div');
@@ -184,6 +194,10 @@ document.addEventListener('DOMContentLoaded', () => {
             const img =
                 document.createElement('img');
 
+            img.loading = index === 0 ? 'eager' : 'lazy';
+            img.decoding = 'async';
+            if (index === 0) img.fetchPriority = 'high';
+            applyOptimizedImageMetadata(img, imgSrc);
             img.src = imgSrc;
 
             img.alt =
@@ -196,6 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 img.onerror = null;
 
+                applyOptimizedImageMetadata(img, fallbackImage);
                 img.src = fallbackImage;
 
             };

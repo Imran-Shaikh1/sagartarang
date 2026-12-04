@@ -10,22 +10,22 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="style.css?v=1.2">
-    <link rel="stylesheet" href="booking.css?v=1.1">
+    <link rel="stylesheet" href="style.min.css?v=2.0.0">
+    <link rel="stylesheet" href="booking.min.css?v=2.0.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
 
     <!-- Scripts & Libraries -->
-    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
-    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    <script defer src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 </head>
 
 <body class="book-body">
@@ -34,7 +34,7 @@
     <header class="navbar book-navbar" id="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <img class="logo-img" src="assets/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo">
+                <img class="logo-img" src="assets/optimized/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo" width="1470" height="928" srcset="assets/optimized/ST-LOGO-1-600w.webp 600w, assets/optimized/ST-LOGO-1-1100w.webp 1100w, assets/optimized/ST-LOGO-1.webp 1470w" sizes="80px" loading="eager" decoding="async">
             </a>
 
             <nav class="nav-links" id="navLinks">
@@ -63,7 +63,7 @@
         <!-- Garden Facing: 3 physical rooms -->
         <div class="room-card">
             <div class="room-image-area">
-                <img src="assets/Room Images/Garden Facing/IMG_9490.WEBP" alt="Garden Facing Room">
+                <img src="assets/optimized/Room Images/Garden Facing/IMG_9490.webp" alt="Garden Facing Room" width="1650" height="2200" srcset="assets/optimized/Room%20Images/Garden%20Facing/IMG_9490-600w.webp 600w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9490-1100w.webp 1100w, assets/optimized/Room%20Images/Garden%20Facing/IMG_9490.webp 1650w" sizes="(max-width: 768px) 100vw, 50vw" loading="eager" fetchpriority="high" decoding="sync">
             </div>
             <div class="room-info-area">
                 <div>
@@ -91,7 +91,7 @@
         <!-- AC Double Bed Room: 1 physical room -->
         <div class="room-card">
             <div class="room-image-area">
-                <img src="assets/Room Images/Ac Double Bed/IMG_9698.webp" alt="AC Double Bed Room">
+                <img src="assets/optimized/Room Images/Ac Double Bed/IMG_9698.webp" alt="AC Double Bed Room" width="2200" height="1238" srcset="assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9698-600w.webp 600w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9698-1100w.webp 1100w, assets/optimized/Room%20Images/Ac%20Double%20Bed/IMG_9698.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             </div>
             <div class="room-info-area">
                 <div>
@@ -121,7 +121,7 @@
         <!-- Executive Deluxe: 4 physical rooms -->
         <div class="room-card">
             <div class="room-image-area">
-                <img src="assets/Room Images/Executive Deluxe/1.webp" alt="Executive Deluxe Room">
+                <img src="assets/optimized/Room Images/Executive Deluxe/1.webp" alt="Executive Deluxe Room" width="2200" height="1238" srcset="assets/optimized/Room%20Images/Executive%20Deluxe/1-600w.webp 600w, assets/optimized/Room%20Images/Executive%20Deluxe/1-1100w.webp 1100w, assets/optimized/Room%20Images/Executive%20Deluxe/1.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             </div>
             <div class="room-info-area">
                 <div>
@@ -149,7 +149,7 @@
         <!-- Super Deluxe: 2 physical rooms -->
         <div class="room-card">
             <div class="room-image-area">
-                <img src="assets/Room Images/Super deluxe website/1.webp" alt="Super Deluxe Room">
+                <img src="assets/optimized/Room Images/Super deluxe website/1.webp" alt="Super Deluxe Room" width="2200" height="1238" srcset="assets/optimized/Room%20Images/Super%20deluxe%20website/1-600w.webp 600w, assets/optimized/Room%20Images/Super%20deluxe%20website/1-1100w.webp 1100w, assets/optimized/Room%20Images/Super%20deluxe%20website/1.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             </div>
             <div class="room-info-area">
                 <div>
@@ -178,7 +178,7 @@
         <!-- Sea Side Deluxe: 2 physical rooms -->
         <div class="room-card">
             <div class="room-image-area">
-                <img src="assets/Room Images/Sea side Deluxe/1.webp" alt="Sea Side Deluxe Room">
+                <img src="assets/optimized/Room Images/Sea side Deluxe/1.webp" alt="Sea Side Deluxe Room" width="1600" height="900" srcset="assets/optimized/Room%20Images/Sea%20side%20Deluxe/1-600w.webp 600w, assets/optimized/Room%20Images/Sea%20side%20Deluxe/1-1100w.webp 1100w, assets/optimized/Room%20Images/Sea%20side%20Deluxe/1.webp 1600w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             </div>
             <div class="room-info-area">
                 <div>
@@ -297,22 +297,23 @@
             messagingSenderId: "42559384671",
             appId: "1:42559384671:web:dd676af15913b10b9f7fea"
         };
-
-        if (typeof firebase !== 'undefined' && !firebase.apps.length) {
-            firebase.initializeApp(firebaseConfig);
-        }
-
-        const db =
-            typeof firebase !== 'undefined' && firebase.apps.length
-                ? firebase.firestore()
-                : null;
+        let db = null;
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof firebase !== 'undefined' && !firebase.apps.length) {
+                firebase.initializeApp(firebaseConfig);
+            }
+            db =
+                typeof firebase !== 'undefined' && firebase.apps.length
+                    ? firebase.firestore()
+                    : null;
+        });
     </script>
 
     <!-- Lenis Smooth Scroll -->
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
 
-    <script src="script.js?v=1.3"></script>
-    <script src="booking.js?v=1.1"></script>
+    <script defer src="script.min.js?v=2.0.0"></script>
+    <script defer src="booking.min.js?v=2.0.0"></script>
 
     <!-- Floating Contact Buttons (WhatsApp & Call) -->
     <div class="floating-contact" aria-label="Quick contact options">

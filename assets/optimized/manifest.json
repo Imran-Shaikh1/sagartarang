@@ -1,0 +1,2668 @@
+{
+  "images": [
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_1941.JPG",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1941.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 105591,
+      "bytes": 80212,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1941-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 51106
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_1943.WEBP",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1943.webp",
+      "width": 1897,
+      "height": 915,
+      "originalWidth": 1897,
+      "originalHeight": 915,
+      "originalBytes": 170778,
+      "bytes": 161620,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1943-600w.webp",
+          "width": 600,
+          "height": 289,
+          "bytes": 21718
+        },
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1943-1100w.webp",
+          "width": 1100,
+          "height": 531,
+          "bytes": 57660
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_1945.JPG",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1945.webp",
+      "width": 720,
+      "height": 540,
+      "originalWidth": 720,
+      "originalHeight": 540,
+      "originalBytes": 57907,
+      "bytes": 56684,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1945-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 35974
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_9485.WEBP",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9485.webp",
+      "width": 2200,
+      "height": 1650,
+      "originalWidth": 2560,
+      "originalHeight": 1920,
+      "originalBytes": 1281072,
+      "bytes": 899224,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9485-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 83312
+        },
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9485-1100w.webp",
+          "width": 1100,
+          "height": 825,
+          "bytes": 246620
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_9501.JPG",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9501.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 88119,
+      "bytes": 46272,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9501-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 29936
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_9503.JPG",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9503.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 89910,
+      "bytes": 49418,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9503-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 30772
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_9504.JPG",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9504.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 105262,
+      "bytes": 94530,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9504-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 59494
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FACADE AND AMENITIES/IMG_9507.WEBP",
+      "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9507.webp",
+      "width": 2048,
+      "height": 1365,
+      "originalWidth": 2048,
+      "originalHeight": 1365,
+      "originalBytes": 318112,
+      "bytes": 274794,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9507-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 23772
+        },
+        {
+          "url": "assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9507-1100w.webp",
+          "width": 1100,
+          "height": 733,
+          "bytes": 69482
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg 2.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-2.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 134342,
+      "bytes": 98192,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 37720
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 134342,
+      "bytes": 98192,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 37720
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg 2.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-2.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 121188,
+      "bytes": 88020,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 31694
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg 3.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-3.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 121188,
+      "bytes": 88020,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-3-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 31694
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 121188,
+      "bytes": 88020,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 31694
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg 2.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-2.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 104782,
+      "bytes": 72212,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 25646
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg 3.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-3.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 104782,
+      "bytes": 72212,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-3-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 25646
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 104782,
+      "bytes": 72212,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 25646
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 91748,
+      "bytes": 61120,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 22646
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg 2.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg-2.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 102764,
+      "bytes": 70002,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg-2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 25032
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 105454,
+      "bytes": 75212,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 25844
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg 2.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-2.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 116852,
+      "bytes": 82082,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 27928
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 116852,
+      "bytes": 82082,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 27928
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg 2.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-2.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 134202,
+      "bytes": 97528,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 34344
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg.webp",
+      "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 134202,
+      "bytes": 97528,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 34344
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/IMG_1942.WEBP",
+      "url": "assets/optimized/GALLERY/POOL/IMG_1942.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 212846,
+      "bytes": 177514,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/IMG_1942-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 59260
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/IMG_4609.JPG",
+      "url": "assets/optimized/GALLERY/POOL/IMG_4609.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 97623,
+      "bytes": 77332,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/IMG_4609-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 49882
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/IMG_9486.WEBP",
+      "url": "assets/optimized/GALLERY/POOL/IMG_9486.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 2560,
+      "originalHeight": 1441,
+      "originalBytes": 250098,
+      "bytes": 160070,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/IMG_9486-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 16822
+        },
+        {
+          "url": "assets/optimized/GALLERY/POOL/IMG_9486-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 47540
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/pool1.jpg",
+      "url": "assets/optimized/GALLERY/POOL/pool1.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 78953,
+      "bytes": 43374,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool1-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 26576
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/pool2.jpg",
+      "url": "assets/optimized/GALLERY/POOL/pool2.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 104302,
+      "bytes": 80682,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 50904
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/pool3.jpg",
+      "url": "assets/optimized/GALLERY/POOL/pool3.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 100270,
+      "bytes": 71204,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool3-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 44606
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/pool4.jpg",
+      "url": "assets/optimized/GALLERY/POOL/pool4.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 84652,
+      "bytes": 46708,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool4-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 28688
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/pool5.jpg",
+      "url": "assets/optimized/GALLERY/POOL/pool5.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 104496,
+      "bytes": 80932,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool5-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 50944
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/POOL/pool6.jpeg",
+      "url": "assets/optimized/GALLERY/POOL/pool6.webp",
+      "width": 2200,
+      "height": 1467,
+      "originalWidth": 4096,
+      "originalHeight": 2731,
+      "originalBytes": 2142729,
+      "bytes": 276188,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool6-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 30000
+        },
+        {
+          "url": "assets/optimized/GALLERY/POOL/pool6-1100w.webp",
+          "width": 1100,
+          "height": 733,
+          "bytes": 80310
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Executive Deluxe/1.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/1.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 295056,
+      "bytes": 123020,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 14552
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 35082
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Executive Deluxe/2.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 403260,
+      "bytes": 155460,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 13346
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 33128
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Executive Deluxe/3.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/3.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 326186,
+      "bytes": 138388,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/3-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 16200
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/3-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 37002
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Executive Deluxe/4.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/4.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 797350,
+      "bytes": 387704,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/4-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 36164
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/4-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 104246
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Executive Deluxe/5.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/5.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 662484,
+      "bytes": 296546,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/5-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 24452
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/5-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 70138
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490.WEBP",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490.webp",
+      "width": 1650,
+      "height": 2200,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "originalBytes": 234804,
+      "bytes": 168658,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490-600w.webp",
+          "width": 600,
+          "height": 800,
+          "bytes": 29492
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490-1100w.webp",
+          "width": 1100,
+          "height": 1467,
+          "bytes": 76628
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491.WEBP",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491.webp",
+      "width": 1650,
+      "height": 2200,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "originalBytes": 245364,
+      "bytes": 171634,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491-600w.webp",
+          "width": 600,
+          "height": 800,
+          "bytes": 31182
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491-1100w.webp",
+          "width": 1100,
+          "height": 1467,
+          "bytes": 77870
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492.WEBP",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492.webp",
+      "width": 1650,
+      "height": 2200,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "originalBytes": 195644,
+      "bytes": 141566,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492-600w.webp",
+          "width": 600,
+          "height": 800,
+          "bytes": 27850
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492-1100w.webp",
+          "width": 1100,
+          "height": 1467,
+          "bytes": 64914
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Sea side Deluxe/1.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/1.webp",
+      "width": 1600,
+      "height": 900,
+      "originalWidth": 1600,
+      "originalHeight": 900,
+      "originalBytes": 102638,
+      "bytes": 98290,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 28596
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 53380
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Sea side Deluxe/2.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 323520,
+      "bytes": 137656,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 16078
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 38390
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c.jpg",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c.webp",
+      "width": 1600,
+      "height": 900,
+      "originalWidth": 1600,
+      "originalHeight": 900,
+      "originalBytes": 162988,
+      "bytes": 99384,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 22432
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 49070
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463.jpg",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463.webp",
+      "width": 2200,
+      "height": 1375,
+      "originalWidth": 2560,
+      "originalHeight": 1600,
+      "originalBytes": 1027673,
+      "bytes": 284318,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463-600w.webp",
+          "width": 600,
+          "height": 375,
+          "bytes": 23750
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463-1100w.webp",
+          "width": 1100,
+          "height": 688,
+          "bytes": 64824
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe/IMG_1944.WEBP",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_1944.webp",
+      "width": 720,
+      "height": 540,
+      "originalWidth": 720,
+      "originalHeight": 540,
+      "originalBytes": 136976,
+      "bytes": 140868,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_1944-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 86392
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe/IMG_9487.JPG",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9487.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 66712,
+      "bytes": 32014,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9487-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 19742
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488.WEBP",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488.webp",
+      "width": 2200,
+      "height": 1650,
+      "originalWidth": 2560,
+      "originalHeight": 1920,
+      "originalBytes": 325462,
+      "bytes": 239054,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 25568
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488-1100w.webp",
+          "width": 1100,
+          "height": 825,
+          "bytes": 61562
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56.jpg",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56.webp",
+      "width": 2200,
+      "height": 1375,
+      "originalWidth": 2560,
+      "originalHeight": 1600,
+      "originalBytes": 921362,
+      "bytes": 241872,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56-600w.webp",
+          "width": 600,
+          "height": 375,
+          "bytes": 21660
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56-1100w.webp",
+          "width": 1100,
+          "height": 688,
+          "bytes": 57092
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.jpg",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.webp",
+      "width": 2200,
+      "height": 1375,
+      "originalWidth": 2560,
+      "originalHeight": 1600,
+      "originalBytes": 940632,
+      "bytes": 262246,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823-600w.webp",
+          "width": 600,
+          "height": 375,
+          "bytes": 21790
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823-1100w.webp",
+          "width": 1100,
+          "height": 688,
+          "bytes": 58452
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe website/1.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/1.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 2155002,
+      "bytes": 103326,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 21422
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 38608
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe website/2.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 2677788,
+      "bytes": 227470,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 31068
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 68732
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe website/3.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/3.webp",
+      "width": 1237,
+      "height": 2200,
+      "originalWidth": 4536,
+      "originalHeight": 8064,
+      "originalBytes": 1358598,
+      "bytes": 86282,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/3-600w.webp",
+          "width": 600,
+          "height": 1067,
+          "bytes": 27728
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/3-1100w.webp",
+          "width": 1100,
+          "height": 1956,
+          "bytes": 59112
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe website/4.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/4.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 1635480,
+      "bytes": 102612,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/4-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 18678
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/4-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 34652
+        }
+      ]
+    },
+    {
+      "source": "assets/GALLERY/ROOM IMAGES/Super deluxe website/5.webp",
+      "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/5.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 1785958,
+      "bytes": 114538,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/5-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 20788
+        },
+        {
+          "url": "assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/5-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 40626
+        }
+      ]
+    },
+    {
+      "source": "assets/IMG_5835.JPG.webp",
+      "url": "assets/optimized/IMG_5835.JPG.webp",
+      "width": 2048,
+      "height": 1365,
+      "originalWidth": 2048,
+      "originalHeight": 1365,
+      "originalBytes": 194448,
+      "bytes": 187734,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/IMG_5835.JPG-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 29938
+        },
+        {
+          "url": "assets/optimized/IMG_5835.JPG-1100w.webp",
+          "width": 1100,
+          "height": 733,
+          "bytes": 66690
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9693.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9693.webp",
+      "width": 1237,
+      "height": 2200,
+      "originalWidth": 4536,
+      "originalHeight": 8064,
+      "originalBytes": 420612,
+      "bytes": 86408,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9693-600w.webp",
+          "width": 600,
+          "height": 1067,
+          "bytes": 25814
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9693-1100w.webp",
+          "width": 1100,
+          "height": 1956,
+          "bytes": 58752
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9694.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9694.webp",
+      "width": 1237,
+      "height": 2200,
+      "originalWidth": 4536,
+      "originalHeight": 8064,
+      "originalBytes": 400986,
+      "bytes": 68322,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9694-600w.webp",
+          "width": 600,
+          "height": 1067,
+          "bytes": 21062
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9694-1100w.webp",
+          "width": 1100,
+          "height": 1956,
+          "bytes": 46506
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9695.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9695.webp",
+      "width": 1237,
+      "height": 2200,
+      "originalWidth": 4536,
+      "originalHeight": 8064,
+      "originalBytes": 424226,
+      "bytes": 70736,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9695-600w.webp",
+          "width": 600,
+          "height": 1067,
+          "bytes": 21586
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9695-1100w.webp",
+          "width": 1100,
+          "height": 1956,
+          "bytes": 47358
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9696.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9696.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 666480,
+      "bytes": 125948,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9696-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 14420
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9696-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 36380
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9697.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9697.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 633854,
+      "bytes": 116102,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9697-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 13744
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9697-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 33728
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9698.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9698.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 465754,
+      "bytes": 80898,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9698-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 11444
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9698-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 25312
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Ac Double Bed/IMG_9699.webp",
+      "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9699.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 453862,
+      "bytes": 78680,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9699-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 11556
+        },
+        {
+          "url": "assets/optimized/Room Images/Ac Double Bed/IMG_9699-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 25148
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Executive Deluxe/1.webp",
+      "url": "assets/optimized/Room Images/Executive Deluxe/1.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 295056,
+      "bytes": 123020,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 14552
+        },
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 35082
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Executive Deluxe/2.webp",
+      "url": "assets/optimized/Room Images/Executive Deluxe/2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 403260,
+      "bytes": 155460,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 13346
+        },
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 33128
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Executive Deluxe/3.webp",
+      "url": "assets/optimized/Room Images/Executive Deluxe/3.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 326186,
+      "bytes": 138388,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/3-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 16200
+        },
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/3-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 37002
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Executive Deluxe/4.webp",
+      "url": "assets/optimized/Room Images/Executive Deluxe/4.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 797350,
+      "bytes": 387704,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/4-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 36164
+        },
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/4-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 104246
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Executive Deluxe/5.webp",
+      "url": "assets/optimized/Room Images/Executive Deluxe/5.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 662484,
+      "bytes": 296546,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/5-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 24452
+        },
+        {
+          "url": "assets/optimized/Room Images/Executive Deluxe/5-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 70138
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Garden Facing/IMG_9490.WEBP",
+      "url": "assets/optimized/Room Images/Garden Facing/IMG_9490.webp",
+      "width": 1650,
+      "height": 2200,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "originalBytes": 234804,
+      "bytes": 168658,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Garden Facing/IMG_9490-600w.webp",
+          "width": 600,
+          "height": 800,
+          "bytes": 29492
+        },
+        {
+          "url": "assets/optimized/Room Images/Garden Facing/IMG_9490-1100w.webp",
+          "width": 1100,
+          "height": 1467,
+          "bytes": 76628
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Garden Facing/IMG_9491.WEBP",
+      "url": "assets/optimized/Room Images/Garden Facing/IMG_9491.webp",
+      "width": 1650,
+      "height": 2200,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "originalBytes": 245364,
+      "bytes": 171634,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Garden Facing/IMG_9491-600w.webp",
+          "width": 600,
+          "height": 800,
+          "bytes": 31182
+        },
+        {
+          "url": "assets/optimized/Room Images/Garden Facing/IMG_9491-1100w.webp",
+          "width": 1100,
+          "height": 1467,
+          "bytes": 77870
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Garden Facing/IMG_9492.WEBP",
+      "url": "assets/optimized/Room Images/Garden Facing/IMG_9492.webp",
+      "width": 1650,
+      "height": 2200,
+      "originalWidth": 1920,
+      "originalHeight": 2560,
+      "originalBytes": 195644,
+      "bytes": 141566,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Garden Facing/IMG_9492-600w.webp",
+          "width": 600,
+          "height": 800,
+          "bytes": 27850
+        },
+        {
+          "url": "assets/optimized/Room Images/Garden Facing/IMG_9492-1100w.webp",
+          "width": 1100,
+          "height": 1467,
+          "bytes": 64914
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Sea side Deluxe/1.webp",
+      "url": "assets/optimized/Room Images/Sea side Deluxe/1.webp",
+      "width": 1600,
+      "height": 900,
+      "originalWidth": 1600,
+      "originalHeight": 900,
+      "originalBytes": 102638,
+      "bytes": 98290,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Sea side Deluxe/1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 28596
+        },
+        {
+          "url": "assets/optimized/Room Images/Sea side Deluxe/1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 53380
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Sea side Deluxe/2.webp",
+      "url": "assets/optimized/Room Images/Sea side Deluxe/2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 4032,
+      "originalHeight": 2268,
+      "originalBytes": 323520,
+      "bytes": 137656,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Sea side Deluxe/2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 16078
+        },
+        {
+          "url": "assets/optimized/Room Images/Sea side Deluxe/2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 38390
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Super deluxe website/1.webp",
+      "url": "assets/optimized/Room Images/Super deluxe website/1.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 2155002,
+      "bytes": 103326,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 21422
+        },
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 38608
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Super deluxe website/2.webp",
+      "url": "assets/optimized/Room Images/Super deluxe website/2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 2677788,
+      "bytes": 227470,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 31068
+        },
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 68732
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Super deluxe website/3.webp",
+      "url": "assets/optimized/Room Images/Super deluxe website/3.webp",
+      "width": 1237,
+      "height": 2200,
+      "originalWidth": 4536,
+      "originalHeight": 8064,
+      "originalBytes": 1358598,
+      "bytes": 86282,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/3-600w.webp",
+          "width": 600,
+          "height": 1067,
+          "bytes": 27728
+        },
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/3-1100w.webp",
+          "width": 1100,
+          "height": 1956,
+          "bytes": 59112
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Super deluxe website/4.webp",
+      "url": "assets/optimized/Room Images/Super deluxe website/4.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 1635480,
+      "bytes": 102612,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/4-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 18678
+        },
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/4-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 34652
+        }
+      ]
+    },
+    {
+      "source": "assets/Room Images/Super deluxe website/5.webp",
+      "url": "assets/optimized/Room Images/Super deluxe website/5.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 8064,
+      "originalHeight": 4536,
+      "originalBytes": 1785958,
+      "bytes": 114538,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/5-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 20788
+        },
+        {
+          "url": "assets/optimized/Room Images/Super deluxe website/5-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 40626
+        }
+      ]
+    },
+    {
+      "source": "assets/ST-LOGO-1.webp",
+      "url": "assets/optimized/ST-LOGO-1.webp",
+      "width": 1470,
+      "height": 928,
+      "originalWidth": 1470,
+      "originalHeight": 928,
+      "originalBytes": 66116,
+      "bytes": 125482,
+      "alpha": true,
+      "variants": [
+        {
+          "url": "assets/optimized/ST-LOGO-1-600w.webp",
+          "width": 600,
+          "height": 379,
+          "bytes": 68126
+        },
+        {
+          "url": "assets/optimized/ST-LOGO-1-1100w.webp",
+          "width": 1100,
+          "height": 694,
+          "bytes": 140148
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/1.webp",
+      "url": "assets/optimized/aboutus-2/1.webp",
+      "width": 2200,
+      "height": 1228,
+      "originalWidth": 2752,
+      "originalHeight": 1536,
+      "originalBytes": 892780,
+      "bytes": 736568,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/1-600w.webp",
+          "width": 600,
+          "height": 335,
+          "bytes": 66872
+        },
+        {
+          "url": "assets/optimized/aboutus-2/1-1100w.webp",
+          "width": 1100,
+          "height": 614,
+          "bytes": 193890
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/10.png",
+      "url": "assets/optimized/aboutus-2/10.webp",
+      "width": 2200,
+      "height": 1062,
+      "originalWidth": 2976,
+      "originalHeight": 1436,
+      "originalBytes": 9838921,
+      "bytes": 702198,
+      "alpha": true,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/10-600w.webp",
+          "width": 600,
+          "height": 290,
+          "bytes": 67408
+        },
+        {
+          "url": "assets/optimized/aboutus-2/10-1100w.webp",
+          "width": 1100,
+          "height": 531,
+          "bytes": 200160
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/11.JPG",
+      "url": "assets/optimized/aboutus-2/11.webp",
+      "width": 1464,
+      "height": 2200,
+      "originalWidth": 4024,
+      "originalHeight": 6048,
+      "originalBytes": 8978743,
+      "bytes": 97512,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/11-600w.webp",
+          "width": 600,
+          "height": 902,
+          "bytes": 23640
+        },
+        {
+          "url": "assets/optimized/aboutus-2/11-1100w.webp",
+          "width": 1100,
+          "height": 1653,
+          "bytes": 52122
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/12.png",
+      "url": "assets/optimized/aboutus-2/12.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 2730,
+      "originalHeight": 1536,
+      "originalBytes": 7595847,
+      "bytes": 249898,
+      "alpha": true,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/12-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 40994
+        },
+        {
+          "url": "assets/optimized/aboutus-2/12-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 99046
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/13.webp",
+      "url": "assets/optimized/aboutus-2/13.webp",
+      "width": 2172,
+      "height": 724,
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "originalBytes": 154910,
+      "bytes": 168980,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/13-600w.webp",
+          "width": 600,
+          "height": 200,
+          "bytes": 16442
+        },
+        {
+          "url": "assets/optimized/aboutus-2/13-1100w.webp",
+          "width": 1100,
+          "height": 367,
+          "bytes": 48294
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/8.JPG",
+      "url": "assets/optimized/aboutus-2/8.webp",
+      "width": 1238,
+      "height": 2200,
+      "originalWidth": 3376,
+      "originalHeight": 6000,
+      "originalBytes": 14516224,
+      "bytes": 298604,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/8-600w.webp",
+          "width": 600,
+          "height": 1066,
+          "bytes": 77736
+        },
+        {
+          "url": "assets/optimized/aboutus-2/8-1100w.webp",
+          "width": 1100,
+          "height": 1955,
+          "bytes": 193622
+        }
+      ]
+    },
+    {
+      "source": "assets/aboutus-2/9.png",
+      "url": "assets/optimized/aboutus-2/9.webp",
+      "width": 1152,
+      "height": 2048,
+      "originalWidth": 1152,
+      "originalHeight": 2048,
+      "originalBytes": 6043636,
+      "bytes": 236138,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/aboutus-2/9-600w.webp",
+          "width": 600,
+          "height": 1067,
+          "bytes": 72946
+        },
+        {
+          "url": "assets/optimized/aboutus-2/9-1100w.webp",
+          "width": 1100,
+          "height": 1956,
+          "bytes": 168274
+        }
+      ]
+    },
+    {
+      "source": "assets/beach/beach1.webp",
+      "url": "assets/optimized/beach/beach1.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 2560,
+      "originalHeight": 1441,
+      "originalBytes": 250098,
+      "bytes": 160070,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/beach/beach1-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 16822
+        },
+        {
+          "url": "assets/optimized/beach/beach1-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 47540
+        }
+      ]
+    },
+    {
+      "source": "assets/beach/beach2.webp",
+      "url": "assets/optimized/beach/beach2.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 2560,
+      "originalHeight": 1441,
+      "originalBytes": 168392,
+      "bytes": 103780,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/beach/beach2-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 12018
+        },
+        {
+          "url": "assets/optimized/beach/beach2-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 32410
+        }
+      ]
+    },
+    {
+      "source": "assets/beach/beach3.webp",
+      "url": "assets/optimized/beach/beach3.webp",
+      "width": 2048,
+      "height": 1365,
+      "originalWidth": 2048,
+      "originalHeight": 1365,
+      "originalBytes": 318112,
+      "bytes": 274794,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/beach/beach3-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 23772
+        },
+        {
+          "url": "assets/optimized/beach/beach3-1100w.webp",
+          "width": 1100,
+          "height": 733,
+          "bytes": 69482
+        }
+      ]
+    },
+    {
+      "source": "assets/beach/beach4.webp",
+      "url": "assets/optimized/beach/beach4.webp",
+      "width": 2200,
+      "height": 1650,
+      "originalWidth": 2560,
+      "originalHeight": 1920,
+      "originalBytes": 250738,
+      "bytes": 131626,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/beach/beach4-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 13198
+        },
+        {
+          "url": "assets/optimized/beach/beach4-1100w.webp",
+          "width": 1100,
+          "height": 825,
+          "bytes": 31934
+        }
+      ]
+    },
+    {
+      "source": "assets/beach/beach5.jpg",
+      "url": "assets/optimized/beach/beach5.webp",
+      "width": 2200,
+      "height": 1238,
+      "originalWidth": 5568,
+      "originalHeight": 3132,
+      "originalBytes": 1683324,
+      "bytes": 173022,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/beach/beach5-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 17556
+        },
+        {
+          "url": "assets/optimized/beach/beach5-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 42972
+        }
+      ]
+    },
+    {
+      "source": "assets/end.webp",
+      "url": "assets/optimized/end.webp",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 307480,
+      "bytes": 338306,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/end-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 62170
+        },
+        {
+          "url": "assets/optimized/end-1100w.webp",
+          "width": 1100,
+          "height": 825,
+          "bytes": 186794
+        }
+      ]
+    },
+    {
+      "source": "assets/events/birthday.jpeg",
+      "url": "assets/optimized/events/birthday.webp",
+      "width": 700,
+      "height": 1200,
+      "originalWidth": 700,
+      "originalHeight": 1200,
+      "originalBytes": 136192,
+      "bytes": 96132,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/birthday-600w.webp",
+          "width": 600,
+          "height": 1029,
+          "bytes": 64068
+        }
+      ]
+    },
+    {
+      "source": "assets/events/corporate.jpeg",
+      "url": "assets/optimized/events/corporate.webp",
+      "width": 736,
+      "height": 1103,
+      "originalWidth": 736,
+      "originalHeight": 1103,
+      "originalBytes": 75461,
+      "bytes": 50208,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/corporate-600w.webp",
+          "width": 600,
+          "height": 899,
+          "bytes": 28880
+        }
+      ]
+    },
+    {
+      "source": "assets/events/crop-image1.png",
+      "url": "assets/optimized/events/crop-image1.webp",
+      "width": 735,
+      "height": 1228,
+      "originalWidth": 735,
+      "originalHeight": 1228,
+      "originalBytes": 728594,
+      "bytes": 71704,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/crop-image1-600w.webp",
+          "width": 600,
+          "height": 1002,
+          "bytes": 39094
+        }
+      ]
+    },
+    {
+      "source": "assets/events/hero-image.webp",
+      "url": "assets/optimized/events/hero-image.webp",
+      "width": 1672,
+      "height": 941,
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 12584,
+      "bytes": 14224,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/hero-image-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 3170
+        },
+        {
+          "url": "assets/optimized/events/hero-image-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 6924
+        }
+      ]
+    },
+    {
+      "source": "assets/events/praposal.jpeg",
+      "url": "assets/optimized/events/praposal.webp",
+      "width": 736,
+      "height": 1104,
+      "originalWidth": 736,
+      "originalHeight": 1104,
+      "originalBytes": 155527,
+      "bytes": 143208,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/praposal-600w.webp",
+          "width": 600,
+          "height": 900,
+          "bytes": 70176
+        }
+      ]
+    },
+    {
+      "source": "assets/events/private.jpeg",
+      "url": "assets/optimized/events/private.webp",
+      "width": 736,
+      "height": 1104,
+      "originalWidth": 736,
+      "originalHeight": 1104,
+      "originalBytes": 66664,
+      "bytes": 37854,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/private-600w.webp",
+          "width": 600,
+          "height": 900,
+          "bytes": 22622
+        }
+      ]
+    },
+    {
+      "source": "assets/events/v.png",
+      "url": "assets/optimized/events/v.webp",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2368064,
+      "bytes": 200030,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/events/v-600w.webp",
+          "width": 600,
+          "height": 450,
+          "bytes": 38884
+        },
+        {
+          "url": "assets/optimized/events/v-1100w.webp",
+          "width": 1100,
+          "height": 825,
+          "bytes": 104490
+        }
+      ]
+    },
+    {
+      "source": "assets/food/desert/modal.webp",
+      "url": "assets/optimized/food/desert/modal.webp",
+      "width": 2200,
+      "height": 1466,
+      "originalWidth": 6064,
+      "originalHeight": 4040,
+      "originalBytes": 362966,
+      "bytes": 106476,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/food/desert/modal-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 14662
+        },
+        {
+          "url": "assets/optimized/food/desert/modal-1100w.webp",
+          "width": 1100,
+          "height": 733,
+          "bytes": 33118
+        }
+      ]
+    },
+    {
+      "source": "assets/food/food1.webp",
+      "url": "assets/optimized/food/food1.webp",
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 134342,
+      "bytes": 98192,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/food/food1-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 37720
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/Food/Appetiser/honey-prawns.webp",
+      "url": "assets/optimized/hotel/Food/Appetiser/honey-prawns.webp",
+      "width": 1464,
+      "height": 2200,
+      "originalWidth": 4024,
+      "originalHeight": 6048,
+      "originalBytes": 2954088,
+      "bytes": 130948,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/Food/Appetiser/honey-prawns-600w.webp",
+          "width": 600,
+          "height": 902,
+          "bytes": 36586
+        },
+        {
+          "url": "assets/optimized/hotel/Food/Appetiser/honey-prawns-1100w.webp",
+          "width": 1100,
+          "height": 1653,
+          "bytes": 73496
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/Food/interior/hotel-interior1.webp",
+      "url": "assets/optimized/hotel/Food/interior/hotel-interior1.webp",
+      "width": 2200,
+      "height": 1509,
+      "originalWidth": 5068,
+      "originalHeight": 3476,
+      "originalBytes": 721572,
+      "bytes": 163048,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/Food/interior/hotel-interior1-600w.webp",
+          "width": 600,
+          "height": 412,
+          "bytes": 26278
+        },
+        {
+          "url": "assets/optimized/hotel/Food/interior/hotel-interior1-1100w.webp",
+          "width": 1100,
+          "height": 754,
+          "bytes": 51018
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/Food/interior/hotel_interior.png",
+      "url": "assets/optimized/hotel/Food/interior/hotel_interior.webp",
+      "width": 1068,
+      "height": 515,
+      "originalWidth": 1068,
+      "originalHeight": 515,
+      "originalBytes": 1033341,
+      "bytes": 98250,
+      "alpha": true,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/Food/interior/hotel_interior-600w.webp",
+          "width": 600,
+          "height": 289,
+          "bytes": 41052
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/Food/webp/a.webp",
+      "url": "assets/optimized/hotel/Food/webp/a.webp",
+      "width": 1467,
+      "height": 2200,
+      "originalWidth": 3648,
+      "originalHeight": 5472,
+      "originalBytes": 2205056,
+      "bytes": 103936,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/Food/webp/a-600w.webp",
+          "width": 600,
+          "height": 900,
+          "bytes": 28738
+        },
+        {
+          "url": "assets/optimized/hotel/Food/webp/a-1100w.webp",
+          "width": 1100,
+          "height": 1650,
+          "bytes": 56930
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/Food/webp/b.webp",
+      "url": "assets/optimized/hotel/Food/webp/b.webp",
+      "width": 2200,
+      "height": 1470,
+      "originalWidth": 3952,
+      "originalHeight": 2640,
+      "originalBytes": 272700,
+      "bytes": 136060,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/Food/webp/b-600w.webp",
+          "width": 600,
+          "height": 401,
+          "bytes": 22140
+        },
+        {
+          "url": "assets/optimized/hotel/Food/webp/b-1100w.webp",
+          "width": 1100,
+          "height": 735,
+          "bytes": 46188
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/Food/webp/c.webp",
+      "url": "assets/optimized/hotel/Food/webp/c.webp",
+      "width": 2200,
+      "height": 1470,
+      "originalWidth": 3952,
+      "originalHeight": 2640,
+      "originalBytes": 277168,
+      "bytes": 122410,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/Food/webp/c-600w.webp",
+          "width": 600,
+          "height": 401,
+          "bytes": 16678
+        },
+        {
+          "url": "assets/optimized/hotel/Food/webp/c-1100w.webp",
+          "width": 1100,
+          "height": 735,
+          "bytes": 37184
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/background.png",
+      "url": "assets/optimized/hotel/background.webp",
+      "width": 1672,
+      "height": 941,
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 1397198,
+      "bytes": 26744,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/background-600w.webp",
+          "width": 600,
+          "height": 338,
+          "bytes": 4180
+        },
+        {
+          "url": "assets/optimized/hotel/background-1100w.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 10898
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/door image.png",
+      "url": "assets/optimized/hotel/door-image.webp",
+      "width": 2200,
+      "height": 2057,
+      "originalWidth": 3752,
+      "originalHeight": 3508,
+      "originalBytes": 1781963,
+      "bytes": 271234,
+      "alpha": true,
+      "variants": [
+        {
+          "url": "assets/optimized/hotel/door-image-600w.webp",
+          "width": 600,
+          "height": 561,
+          "bytes": 54220
+        },
+        {
+          "url": "assets/optimized/hotel/door-image-1100w.webp",
+          "width": 1100,
+          "height": 1028,
+          "bytes": 118488
+        }
+      ]
+    },
+    {
+      "source": "assets/hotel/logo.png",
+      "url": "assets/optimized/hotel/logo.webp",
+      "width": 517,
+      "height": 483,
+      "originalWidth": 517,
+      "originalHeight": 483,
+      "originalBytes": 43304,
+      "bytes": 17240,
+      "alpha": true,
+      "variants": []
+    },
+    {
+      "source": "assets/name.png",
+      "url": "assets/optimized/name.webp",
+      "width": 1162,
+      "height": 215,
+      "originalWidth": 1162,
+      "originalHeight": 215,
+      "originalBytes": 173007,
+      "bytes": 48870,
+      "alpha": true,
+      "variants": [
+        {
+          "url": "assets/optimized/name-600w.webp",
+          "width": 600,
+          "height": 111,
+          "bytes": 26848
+        },
+        {
+          "url": "assets/optimized/name-1100w.webp",
+          "width": 1100,
+          "height": 204,
+          "bytes": 51668
+        }
+      ]
+    },
+    {
+      "source": "assets/pool/pool1.jpg",
+      "url": "assets/optimized/pool/pool1.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 78953,
+      "bytes": 43374,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/pool/pool1-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 26576
+        }
+      ]
+    },
+    {
+      "source": "assets/pool/pool2.jpg",
+      "url": "assets/optimized/pool/pool2.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 104302,
+      "bytes": 80682,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/pool/pool2-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 50904
+        }
+      ]
+    },
+    {
+      "source": "assets/pool/pool3.jpg",
+      "url": "assets/optimized/pool/pool3.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 100270,
+      "bytes": 71204,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/pool/pool3-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 44606
+        }
+      ]
+    },
+    {
+      "source": "assets/pool/pool4.jpg",
+      "url": "assets/optimized/pool/pool4.webp",
+      "width": 720,
+      "height": 480,
+      "originalWidth": 720,
+      "originalHeight": 480,
+      "originalBytes": 84652,
+      "bytes": 46708,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/pool/pool4-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 28688
+        }
+      ]
+    },
+    {
+      "source": "assets/pool/pool6.jpeg",
+      "url": "assets/optimized/pool/pool6.webp",
+      "width": 2200,
+      "height": 1467,
+      "originalWidth": 4096,
+      "originalHeight": 2731,
+      "originalBytes": 2142729,
+      "bytes": 276188,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/pool/pool6-600w.webp",
+          "width": 600,
+          "height": 400,
+          "bytes": 30000
+        },
+        {
+          "url": "assets/optimized/pool/pool6-1100w.webp",
+          "width": 1100,
+          "height": 733,
+          "bytes": 80310
+        }
+      ]
+    },
+    {
+      "source": "assets/resort image.webp",
+      "url": "assets/optimized/resort-image.webp",
+      "width": 1897,
+      "height": 915,
+      "originalWidth": 1897,
+      "originalHeight": 915,
+      "originalBytes": 170778,
+      "bytes": 161620,
+      "alpha": false,
+      "variants": [
+        {
+          "url": "assets/optimized/resort-image-600w.webp",
+          "width": 600,
+          "height": 289,
+          "bytes": 21718
+        },
+        {
+          "url": "assets/optimized/resort-image-1100w.webp",
+          "width": 1100,
+          "height": 531,
+          "bytes": 57660
+        }
+      ]
+    }
+  ],
+  "video": {
+    "source": "assets/hero-video.mp4",
+    "sourceBytes": 16445026,
+    "url": "assets/optimized/hero-video.mp4",
+    "bytes": 4049067,
+    "crf": 34,
+    "poster": "assets/optimized/hero-poster.webp",
+    "posterBytes": 79418
+  },
+  "font": {
+    "source": "fonts/font 1.otf",
+    "sourceBytes": 23704,
+    "url": "fonts/font-1.woff2",
+    "bytes": 16352
+  },
+  "imageSourceBytes": 109428475,
+  "imageOptimizedBytes": 25969930
+}

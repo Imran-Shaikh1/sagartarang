@@ -10,12 +10,12 @@
   <!-- Google Fonts for Elegant and Simple Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap"></noscript>
 
   <!-- Dashboard Styling -->
-  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="admin.min.css?v=2.0.0">
 </head>
 
 <body>
@@ -24,8 +24,8 @@
   <div id="loginGate" class="login-overlay" style="display: flex;">
     <div class="login-card">
       <div class="login-logo-area">
-        <img src="assets/ST-LOGO-1.webp" alt="Sagar Taranga Logo" class="login-logo"
-          onerror="this.style.display='none'">
+        <img src="assets/optimized/ST-LOGO-1.webp" alt="Sagar Taranga Logo" class="login-logo"
+          onerror="this.style.display='none'" width="1470" height="928" srcset="assets/optimized/ST-LOGO-1-600w.webp 600w, assets/optimized/ST-LOGO-1-1100w.webp 1100w, assets/optimized/ST-LOGO-1.webp 1470w" sizes="80px" loading="eager" fetchpriority="high" decoding="sync">
         <div>
           <h2 class="login-resort-name">Sagar Taranga</h2>
           <p class="login-subtitle">Owner Portal Login</p>
@@ -54,8 +54,8 @@
     <header class="admin-header" id="dashboardHeader">
       <div class="header-container">
         <div class="logo-area">
-          <img src="assets/ST-LOGO-1.webp" alt="Sagar Taranga Logo" class="admin-logo"
-            onerror="this.style.display='none'">
+          <img src="assets/optimized/ST-LOGO-1.webp" alt="Sagar Taranga Logo" class="admin-logo"
+            onerror="this.style.display='none'" width="1470" height="928" srcset="assets/optimized/ST-LOGO-1-600w.webp 600w, assets/optimized/ST-LOGO-1-1100w.webp 1100w, assets/optimized/ST-LOGO-1.webp 1470w" sizes="(max-width: 768px) 100vw, 50vw" loading="eager" decoding="async">
           <div>
             <h1 class="resort-name">Sagar Taranga</h1>
             <p class="dashboard-badge">Owner Booking Dashboard</p>
@@ -486,7 +486,7 @@
   <!-- ================================================================= -->
 
   <!-- Dashboard JavaScript Logic -->
-  <script src="admin.js"></script>
+  <script src="admin.min.js?v=2.0.0"></script>
 </body>
 
 </html>

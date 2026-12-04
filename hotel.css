@@ -56,7 +56,7 @@ body.hotel-page-body .navbar {
   position: absolute;
   inset: 0;
 
-  background-image: url("assets/hotel/background.png");
+  background-image: url("assets/optimized/hotel/background.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -211,7 +211,8 @@ body.restaurant-active .navbar .nav-toggle.open span {
 
 @font-face {
   font-family: "HotelFont";
-  src: url("fonts/font 1.otf") format("opentype");
+  font-display: swap;
+  src: url("fonts/font-1.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
 }

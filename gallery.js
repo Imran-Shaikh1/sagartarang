@@ -1,3 +1,13 @@
+const optimizedImageMetadata = Object.freeze({"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1941.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1941-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1941.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1943.webp":{"width":1897,"height":915,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1943-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1943-1100w.webp 1100w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1943.webp 1897w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1945.webp":{"width":720,"height":540,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1945-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_1945.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9485.webp":{"width":2200,"height":1650,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9485-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9485-1100w.webp 1100w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9485.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9501.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9501-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9501.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9503.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9503-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9503.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9504.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9504-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9504.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9507.webp":{"width":2048,"height":1365,"srcset":"assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9507-600w.webp 600w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9507-1100w.webp 1100w, assets/optimized/GALLERY/FACADE%20AND%20AMENITIES/IMG_9507.webp 2048w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-2.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-2-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-2.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-2.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-2-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-2.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-3.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-3-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-3.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-2.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-2-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-2.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-3.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-3-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-3.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg-2.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg-2-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg-2.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-2.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-2-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-2.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-2.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-2-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-2.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-600w.webp 600w, assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/IMG_1942.webp":{"width":1024,"height":683,"srcset":"assets/optimized/GALLERY/POOL/IMG_1942-600w.webp 600w, assets/optimized/GALLERY/POOL/IMG_1942.webp 1024w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/IMG_4609.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/POOL/IMG_4609-600w.webp 600w, assets/optimized/GALLERY/POOL/IMG_4609.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/IMG_9486.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/POOL/IMG_9486-600w.webp 600w, assets/optimized/GALLERY/POOL/IMG_9486-1100w.webp 1100w, assets/optimized/GALLERY/POOL/IMG_9486.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/pool1.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/POOL/pool1-600w.webp 600w, assets/optimized/GALLERY/POOL/pool1.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/pool2.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/POOL/pool2-600w.webp 600w, assets/optimized/GALLERY/POOL/pool2.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/pool3.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/POOL/pool3-600w.webp 600w, assets/optimized/GALLERY/POOL/pool3.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/pool4.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/POOL/pool4-600w.webp 600w, assets/optimized/GALLERY/POOL/pool4.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/pool5.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/POOL/pool5-600w.webp 600w, assets/optimized/GALLERY/POOL/pool5.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/POOL/pool6.webp":{"width":2200,"height":1467,"srcset":"assets/optimized/GALLERY/POOL/pool6-600w.webp 600w, assets/optimized/GALLERY/POOL/pool6-1100w.webp 1100w, assets/optimized/GALLERY/POOL/pool6.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/1.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/1-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/1-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/1.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/2.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/2-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/2-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/2.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/3.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/3-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/3-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/3.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/4.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/4-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/4-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/4.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/5.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/5-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/5-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Executive%20Deluxe/5.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490.webp":{"width":1650,"height":2200,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9490-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9490-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9490.webp 1650w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491.webp":{"width":1650,"height":2200,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9491-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9491-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9491.webp 1650w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492.webp":{"width":1650,"height":2200,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9492-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9492-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Garden%20Facing/IMG_9492.webp 1650w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/1.webp":{"width":1600,"height":900,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/1-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/1-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/1.webp 1600w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/2.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/2-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/2-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/2.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c.webp":{"width":1600,"height":900,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Sea%20side%20Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c.webp 1600w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463.webp":{"width":2200,"height":1375,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/95e8672d-913b-47f4-b3be-338cc99d9463-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/95e8672d-913b-47f4-b3be-338cc99d9463-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/95e8672d-913b-47f4-b3be-338cc99d9463.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_1944.webp":{"width":720,"height":540,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_1944-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_1944.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9487.webp":{"width":720,"height":480,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_9487-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_9487.webp 720w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488.webp":{"width":2200,"height":1650,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_9488-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_9488-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/IMG_9488.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56.webp":{"width":2200,"height":1375,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/PHOTO-2026-05-18-11-39-56-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/PHOTO-2026-05-18-11-39-56-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/PHOTO-2026-05-18-11-39-56.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.webp":{"width":2200,"height":1375,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/1.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/1-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/1-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/1.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/2.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/2-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/2-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/2.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/3.webp":{"width":1237,"height":2200,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/3-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/3-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/3.webp 1237w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/4.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/4-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/4-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/4.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"},"assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/5.webp":{"width":2200,"height":1238,"srcset":"assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/5-600w.webp 600w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/5-1100w.webp 1100w, assets/optimized/GALLERY/ROOM%20IMAGES/Super%20deluxe%20website/5.webp 2200w","sizes":"(max-width: 768px) 90vw, 45vw"}});
+const applyOptimizedImageMetadata = (image, source) => {
+  const metadata = optimizedImageMetadata[source];
+  if (!metadata) return;
+  image.width = metadata.width;
+  image.height = metadata.height;
+  if (metadata.srcset) image.srcset = metadata.srcset;
+  image.sizes = metadata.sizes;
+};
+
 /* =========================================
    SMOOTH MOMENTUM SCROLL (Lenis)
    ========================================= */
@@ -28,21 +38,21 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'CULINARY EXCELLENCE',
       caption: 'A sensory journey of authentic coastal delicacies, fresh catch curries, and poolside refreshments.',
       images: [
-        'assets/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg 2.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg 2.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg 2.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg 3.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg 2.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg 3.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg 2.webp',
-        'assets/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg 2.webp'
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5886.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5890.jpg-1024x683-1-jpeg-2.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5925.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg-2.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-2.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5867.jpg-1024x683-1-jpeg-3.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-2.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5884.jpg-1024x683-1-jpeg-3.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5940.jpg-1024x683-1-jpeg-2.webp',
+        'assets/optimized/GALLERY/FOOD/Copy-of-IMG_5953.jpg-1024x683-1-jpeg-2.webp'
       ]
     },
     amenities: {
@@ -51,14 +61,14 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'SERENE SURROUNDINGS',
       caption: 'Lush tropical grounds, sunlit verandas, and peaceful spaces designed for your ultimate beach getaway.',
       images: [
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_1943.WEBP',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_1941.JPG',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_9485.WEBP',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_1945.JPG',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_9501.JPG',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_9503.JPG',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_9504.JPG',
-        'assets/GALLERY/FACADE AND AMENITIES/IMG_9507.WEBP'
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1943.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1941.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9485.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_1945.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9501.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9503.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9504.webp',
+        'assets/optimized/GALLERY/FACADE AND AMENITIES/IMG_9507.webp'
       ]
     },
     'executive-deluxe': {
@@ -67,11 +77,11 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'SPACIOUS COASTAL LUXURY',
       caption: 'Spacious coastal luxury with elegant woodwork, serene lighting, and premium comfort.',
       images: [
-        'assets/GALLERY/ROOM IMAGES/Executive Deluxe/1.webp',
-        'assets/GALLERY/ROOM IMAGES/Executive Deluxe/2.webp',
-        'assets/GALLERY/ROOM IMAGES/Executive Deluxe/3.webp',
-        'assets/GALLERY/ROOM IMAGES/Executive Deluxe/4.webp',
-        'assets/GALLERY/ROOM IMAGES/Executive Deluxe/5.webp'
+        'assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/1.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/2.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/3.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/4.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Executive Deluxe/5.webp'
       ]
     },
     'garden-facing': {
@@ -80,9 +90,9 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'PEACEFUL NATURE RETREAT',
       caption: 'Serene rooms surrounded by lush tropical greenery, open gardens, and restful calm.',
       images: [
-        'assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490.WEBP',
-        'assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491.WEBP',
-        'assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492.WEBP'
+        'assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9491.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/IMG_9492.webp'
       ]
     },
     'sea-side-deluxe': {
@@ -91,9 +101,9 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'OCEAN BREEZE & LUXURY',
       caption: 'Deluxe accommodations with gentle sea breezes and peaceful coastal aesthetics.',
       images: [
-        'assets/GALLERY/ROOM IMAGES/Sea side Deluxe/1.webp',
-        'assets/GALLERY/ROOM IMAGES/Sea side Deluxe/2.webp',
-        'assets/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c.jpg'
+        'assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/1.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/2.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Sea side Deluxe/278b48c3-d57e-4019-a305-e78c017e4b6c.webp'
       ]
     },
     'super-deluxe': {
@@ -102,11 +112,11 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'PREMIUM COMFORT & STYLE',
       caption: 'Expansive premium bedrooms offering exceptional coastal charm, bespoke furnishings, and luxury.',
       images: [
-        'assets/GALLERY/ROOM IMAGES/Super deluxe website/1.webp',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe website/2.webp',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe website/3.webp',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe website/4.webp',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe website/5.webp'
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/1.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/2.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/3.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/4.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe website/5.webp'
       ]
     },
     'ac-double': {
@@ -115,12 +125,12 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'SPACIOUS FAMILY COMFORT',
       caption: 'Spacious air-conditioned accommodation with double beds, ideal for families and group stays.',
       images: [
-        'assets/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.jpg',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463.jpg',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe/IMG_1944.WEBP',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe/IMG_9487.JPG',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488.WEBP',
-        'assets/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56.jpg'
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/95e8672d-913b-47f4-b3be-338cc99d9463.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_1944.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9487.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/IMG_9488.webp',
+        'assets/optimized/GALLERY/ROOM IMAGES/Super deluxe/PHOTO-2026-05-18-11-39-56.webp'
       ]
     },
     pool: {
@@ -129,15 +139,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: 'AZURE TRANQUILITY',
       caption: 'Sparkling waters framed by swaying coconut palms, offering hours of relaxation under the sun.',
       images: [
-        'assets/GALLERY/POOL/pool1.jpg',
-        'assets/GALLERY/POOL/pool2.jpg',
-        'assets/GALLERY/POOL/pool3.jpg',
-        'assets/GALLERY/POOL/pool4.jpg',
-        'assets/GALLERY/POOL/pool5.jpg',
-        'assets/GALLERY/POOL/pool6.jpeg',
-        'assets/GALLERY/POOL/IMG_4609.JPG',
-        'assets/GALLERY/POOL/IMG_1942.WEBP',
-        'assets/GALLERY/POOL/IMG_9486.WEBP'
+        'assets/optimized/GALLERY/POOL/pool1.webp',
+        'assets/optimized/GALLERY/POOL/pool2.webp',
+        'assets/optimized/GALLERY/POOL/pool3.webp',
+        'assets/optimized/GALLERY/POOL/pool4.webp',
+        'assets/optimized/GALLERY/POOL/pool5.webp',
+        'assets/optimized/GALLERY/POOL/pool6.webp',
+        'assets/optimized/GALLERY/POOL/IMG_4609.webp',
+        'assets/optimized/GALLERY/POOL/IMG_1942.webp',
+        'assets/optimized/GALLERY/POOL/IMG_9486.webp'
       ]
     }
   };
@@ -534,7 +544,7 @@ document.addEventListener('DOMContentLoaded', () => {
       item.style.animationDelay = `${delay}s`;
 
       item.innerHTML = `
-        <img class="collage-img" src="${encodeURI(src)}" alt="${folderName} moment ${index + 1}" loading="lazy" />
+        <img class="collage-img" src="${encodeURI(src)}" alt="${folderName} moment ${index + 1}" loading="lazy" decoding="async" />
         <div class="collage-hover-overlay">
           <span class="collage-hover-label">${folderName} #${index + 1}</span>
           <div class="collage-hover-icon">
@@ -547,6 +557,8 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         </div>
       `;
+
+      applyOptimizedImageMetadata(item.querySelector('.collage-img'), src);
 
       // Trigger the upward push animation
       requestAnimationFrame(() => {
@@ -610,6 +622,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const updateLightboxContent = () => {
     if (!lightboxCurrentList.length) return;
     const src = lightboxCurrentList[lightboxActiveIndex];
+    applyOptimizedImageMetadata(lightboxActiveImg, src);
+    lightboxActiveImg.loading = 'eager';
+    lightboxActiveImg.decoding = 'async';
     lightboxActiveImg.src = encodeURI(src);
     lightboxCategoryName.textContent = galleryData[activeCollageCategory]?.folderName || activeCollageCategory.toUpperCase();
     lightboxCounter.textContent = `${lightboxActiveIndex + 1} / ${lightboxCurrentList.length}`;

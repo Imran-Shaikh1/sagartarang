@@ -8,10 +8,11 @@
   <title>Sagartarang Beach Resort | Alibag, Maharashtra</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=1.6">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="style.min.css?v=2.0.0">
+  <link rel="preload" as="image" href="assets/optimized/hero-poster.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -20,7 +21,7 @@
   <header class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="logo">
-        <img class="logo-img" src="assets/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo">
+        <img class="logo-img" src="assets/optimized/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo" width="1470" height="928" srcset="assets/optimized/ST-LOGO-1-600w.webp 600w, assets/optimized/ST-LOGO-1-1100w.webp 1100w, assets/optimized/ST-LOGO-1.webp 1470w" sizes="80px" loading="eager" decoding="async">
 
       </a>
 
@@ -45,13 +46,13 @@
   <!-- Hero Section -->
   <section class="hero" id="hero">
     <div class="hero-text">
-      <img class="img" src="assets/name.png" alt="Sagar Tarang">
+      <img class="img" src="assets/optimized/name.webp" alt="Sagar Tarang" width="1162" height="215" srcset="assets/optimized/name-600w.webp 600w, assets/optimized/name-1100w.webp 1100w, assets/optimized/name.webp 1162w" sizes="(max-width: 480px) 180px, (max-width: 768px) 240px, 450px" loading="eager" fetchpriority="high" decoding="sync">
       <a href="booking.html" class="hero-book-btn">Book Now</a>
     </div>
     <div class="hero-media">
-      <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/optimized/hero-poster.webp" preload="metadata">
         <!-- Replace this src with your own resort video file -->
-        <source src="assets/hero-video.mp4" type="video/mp4">
+        <source src="assets/optimized/hero-video.mp4" type="video/mp4">
       </video>
 
       <div class="hero-scroll" id="heroScroll">
@@ -75,7 +76,7 @@
       <div class="video-corner-frame"></div>
       <div class="side-video">
         <video autoplay muted loop playsinline>
-          <source src="assets/hero-video.mp4" type="video/mp4">
+          <source src="assets/optimized/hero-video.mp4" type="video/mp4">
         </video>
       </div>
       <div class="video-wave-decor">
@@ -90,7 +91,7 @@
     <div class="side-photo-wrapper fade-up delay-1">
       <div class="photo-dots-decor"></div>
       <div class="side-photo">
-        <img src="assets/IMG_5835.JPG.webp" alt="">
+        <img src="assets/optimized/IMG_5835.JPG.webp" alt="" width="2048" height="1365" srcset="assets/optimized/IMG_5835.JPG-600w.webp 600w, assets/optimized/IMG_5835.JPG-1100w.webp 1100w, assets/optimized/IMG_5835.JPG.webp 2048w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
       </div>
     </div>
     <h2 class="for-all fade-up delay-1">
@@ -127,7 +128,7 @@
     <div class="youtube-video">
       <iframe src="https://www.youtube.com/embed/IVFpZjx4Rqs" title="Sagar Tarang Beach Resort" frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy">
       </iframe>
     </div>
   </section>
@@ -149,7 +150,7 @@
         </h2>
 
         <div class="resort-image-wrapper">
-          <img src="assets/resort image.webp" alt="Sagartarang Resort">
+          <img src="assets/optimized/resort-image.webp" alt="Sagartarang Resort" width="1897" height="915" srcset="assets/optimized/resort-image-600w.webp 600w, assets/optimized/resort-image-1100w.webp 1100w, assets/optimized/resort-image.webp 1897w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
         </div>
 
       </div>
@@ -164,7 +165,7 @@
 
 
 
-            <img src="assets/pool/pool6.jpeg" alt="Pool">
+            <img src="assets/optimized/pool/pool6.webp" alt="Pool" width="2200" height="1467" srcset="assets/optimized/pool/pool6-600w.webp 600w, assets/optimized/pool/pool6-1100w.webp 1100w, assets/optimized/pool/pool6.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             <h2 class="pool-title1">
               POOL
             </h2>
@@ -183,7 +184,7 @@
 
 
 
-            <img src="assets/beach/beach5.jpg" alt="Beach">
+            <img src="assets/optimized/beach/beach5.webp" alt="Beach" width="2200" height="1238" srcset="assets/optimized/beach/beach5-600w.webp 600w, assets/optimized/beach/beach5-1100w.webp 1100w, assets/optimized/beach/beach5.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             <h2 class="beach-title1">
               BEACH
             </h2>
@@ -203,7 +204,7 @@
 
 
 
-            <img src="assets/food/food1.webp" alt="Food">
+            <img src="assets/optimized/food/food1.webp" alt="Food" width="1024" height="683" srcset="assets/optimized/food/food1-600w.webp 600w, assets/optimized/food/food1.webp 1024w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
             <h2 class="food-title1">
               FOOD
             </h2>
@@ -361,10 +362,10 @@
 
   <section class="page-6" id="page-6">
     <div>
-      <img class="end-img" src="assets/end.webp" alt="">
+      <img class="end-img" src="assets/optimized/end.webp" alt="" width="1448" height="1086" srcset="assets/optimized/end-600w.webp 600w, assets/optimized/end-1100w.webp 1100w, assets/optimized/end.webp 1448w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
 
     </div>
-    <img class="end" src="assets/name.png" alt="">
+    <img class="end" src="assets/optimized/name.webp" alt="" width="1162" height="215" srcset="assets/optimized/name-600w.webp 600w, assets/optimized/name-1100w.webp 1100w, assets/optimized/name.webp 1162w" sizes="80px" loading="lazy" decoding="async">
 
     <div class="end-contact">
 
@@ -412,7 +413,7 @@
   <!-- Lenis Smooth Scroll -->
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
 
-  <script src="script.js?v=1.6"></script>
+  <script src="script.min.js?v=2.0.0"></script>
 
   <script>
     const lenis = new Lenis({
