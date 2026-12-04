@@ -40,3 +40,5 @@ npm-debug.log*
 
 # Downloaded external website files
 /assets/aboutus-2/IRCTC*
+.venv/
+
