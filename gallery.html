@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Our Visual Diary — Sagar Tarang Beach Resort Alibaug</title>
+  <meta name="description"
+    content="Experience Sagar Tarang Beach Resort through our visual diary. Explore our asymmetric photo stories of culinary delights, pool sanctuary, luxury rooms, and serene coastal amenities.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Raleway:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="style.css?v=1.6">
+  <link rel="stylesheet" href="gallery.css?v=2.4">
+</head>
+
+<body class="gallery-body-page">
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img class="logo-img" src="assets/ST-LOGO-1.webp" alt="Sagartarang Beach Resort logo">
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about-2.html">About</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="hotel.html?trigger=true">Restaurant</a>
+        <a href="booking.html" target="_blank">Book Now</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Showcase Container -->
+  <main class="gallery-showcase-wrapper" id="showcaseWrapper">
+
+    <!-- Header Section (Upper-side center) -->
+    <header class="showcase-header">
+      <span class="gallery-kicker">GALLERY</span>
+      <h1 class="gallery-title">Our Visual Diary</h1>
+      <p class="gallery-tagline">
+        See the coastal world through our lens: memories, flavors, tranquil spaces, and beachside moments
+      </p>
+
+      <!-- Category Filter Pills -->
+      <nav class="gallery-pill-nav" aria-label="Gallery category filters">
+        <button class="pill-btn active" data-category="super-deluxe" id="pill-super-deluxe">Super Deluxe</button>
+        <button class="pill-btn" data-category="sea-side-deluxe" id="pill-sea-side-deluxe">Sea Side</button>
+        <button class="pill-btn" data-category="executive-deluxe" id="pill-executive-deluxe">Executive</button>
+        <button class="pill-btn" data-category="garden-facing" id="pill-garden-facing">Garden</button>
+        <button class="pill-btn" data-category="ac-double" id="pill-ac-double">AC Double</button>
+        <button class="pill-btn" data-category="food" id="pill-food">Food</button>
+        <button class="pill-btn" data-category="amenities" id="pill-amenities">Amenities</button>
+        <button class="pill-btn" data-category="pool" id="pill-pool">Pool</button>
+        <button class="pill-btn view-more-pill" id="viewMoreBtn">
+          <span>Explore Collage</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- 3D Rotating Cards Carousel Section -->
+    <section class="carousel-section" id="carouselSection" aria-label="3D Rotating Showcase">
+      <div class="carousel-stage-container">
+        
+        <!-- Navigation Arrow Prev -->
+        <button class="carousel-arrow prev" id="carouselPrevBtn" aria-label="Previous card">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <!-- The 3D Cards Stage -->
+        <div class="carousel-stage" id="carouselStage">
+          <!-- Card 1: Super Deluxe -->
+          <article class="carousel-card" data-category="super-deluxe" data-index="0" tabindex="0" role="button" aria-label="View Super Deluxe Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/ROOM IMAGES/Super deluxe website/1.webp" alt="Super Deluxe">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">SUPER DELUXE</h2>
+                <p class="card-subtext">Beachfront Elegance &amp; Luxury</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Sea Side Deluxe -->
+          <article class="carousel-card" data-category="sea-side-deluxe" data-index="1" tabindex="0" role="button" aria-label="View Sea Side Deluxe Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/ROOM IMAGES/Sea side Deluxe/1.webp" alt="Sea Side Deluxe">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">SEA SIDE</h2>
+                <p class="card-subtext">Ocean Breeze &amp; Coastal Luxury</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Executive Deluxe -->
+          <article class="carousel-card" data-category="executive-deluxe" data-index="2" tabindex="0" role="button" aria-label="View Executive Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/ROOM IMAGES/Executive Deluxe/1.webp" alt="Executive">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">EXECUTIVE</h2>
+                <p class="card-subtext">Spacious Coastal Luxury</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Garden Facing -->
+          <article class="carousel-card" data-category="garden-facing" data-index="3" tabindex="0" role="button" aria-label="View Garden Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/ROOM IMAGES/Garden Facing/IMG_9490.WEBP" alt="Garden">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">GARDEN</h2>
+                <p class="card-subtext">Serene Greenery &amp; Comfort</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: AC Double -->
+          <article class="carousel-card" data-category="ac-double" data-index="4" tabindex="0" role="button" aria-label="View AC Double Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/ROOM IMAGES/Super deluxe/fd516d8c-b05a-47e8-9332-5fec5f778823.jpg" alt="AC Double">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">AC DOUBLE</h2>
+                <p class="card-subtext">Spacious Family Comfort</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Food -->
+          <article class="carousel-card" data-category="food" data-index="5" tabindex="0" role="button" aria-label="View Food Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/FOOD/Copy-of-IMG_5780.jpg-1024x683-1-jpeg.webp" alt="Food &amp; Dining">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">FOOD</h2>
+                <p class="card-subtext">15 Coastal Culinary Creations</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 7: Amenities -->
+          <article class="carousel-card" data-category="amenities" data-index="6" tabindex="0" role="button" aria-label="View Amenities Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/FACADE AND AMENITIES/IMG_1943.WEBP" alt="Facade and Amenities">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">AMENITIES</h2>
+                <p class="card-subtext">Architecture &amp; Seaside Spaces</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 8: Pool -->
+          <article class="carousel-card" data-category="pool" data-index="7" tabindex="0" role="button" aria-label="View Pool Collage">
+            <div class="card-inner">
+              <img class="card-bg-img" src="assets/GALLERY/POOL/pool1.jpg" alt="Swimming Pool">
+              <div class="card-gradient-overlay"></div>
+              <div class="card-content">
+                <span class="card-badge">Collection</span>
+                <h2 class="card-folder-name">POOL</h2>
+                <p class="card-subtext">Azure Oasis &amp; Tropical Calm</p>
+                <div class="card-action-hint">
+                  <span>Open Collage</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Navigation Arrow Next -->
+        <button class="carousel-arrow next" id="carouselNextBtn" aria-label="Next card">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+      </div>
+
+      <!-- Bottom Bar with Indicators & Fullscreen expand icon -->
+      <div class="carousel-bottom-bar">
+        <!-- Pagination Dots -->
+        <div class="carousel-dots" id="carouselDots">
+          <button class="dot active" data-index="0" aria-label="Go to slide 1"></button>
+          <button class="dot" data-index="1" aria-label="Go to slide 2"></button>
+          <button class="dot" data-index="2" aria-label="Go to slide 3"></button>
+          <button class="dot" data-index="3" aria-label="Go to slide 4"></button>
+          <button class="dot" data-index="4" aria-label="Go to slide 5"></button>
+          <button class="dot" data-index="5" aria-label="Go to slide 6"></button>
+          <button class="dot" data-index="6" aria-label="Go to slide 7"></button>
+          <button class="dot" data-index="7" aria-label="Go to slide 8"></button>
+        </div>
+
+        <!-- Fullscreen icon in the bottom right corner (like reference image) -->
+        <button class="fullscreen-toggle-btn" id="fullscreenToggleBtn" title="Toggle Fullscreen" aria-label="Toggle Fullscreen">
+          <svg class="icon-expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <svg class="icon-collapse" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <polyline points="4 14 10 14 10 20"></polyline>
+            <polyline points="20 10 14 10 14 4"></polyline>
+            <line x1="14" y1="10" x2="21" y2="3"></line>
+            <line x1="10" y1="14" x2="3" y2="21"></line>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       Asymmetric Collage View Overlay (Pushes upward from bottom with animation)
+       ========================================================================== -->
+  <section class="collage-modal-view" id="collageModalView" aria-hidden="true" role="dialog" aria-label="Photo Collage Gallery">
+    
+    <!-- Top Sticky Bar inside Collage -->
+    <div class="collage-header-bar">
+      <div class="collage-bar-inner">
+        <!-- Back Button -->
+        <button class="collage-back-btn" id="collageBackBtn" aria-label="Back to 3D Carousel">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to Showcase</span>
+        </button>
+
+        <!-- Current Category Heading -->
+        <div class="collage-heading-center">
+          <span class="collage-badge-tag" id="collageBadgeTag">COLLECTION</span>
+          <h2 class="collage-title-text" id="collageTitleText">SUPER DELUXE GALLERY</h2>
+        </div>
+
+        <!-- In-Collage Category Pill Switcher -->
+        <div class="collage-tabs-wrapper">
+          <div class="collage-category-tabs" id="collageCategoryTabs">
+            <button class="tab-btn active" data-cat="super-deluxe">Super Deluxe</button>
+            <button class="tab-btn" data-cat="sea-side-deluxe">Sea Side</button>
+            <button class="tab-btn" data-cat="executive-deluxe">Executive</button>
+            <button class="tab-btn" data-cat="garden-facing">Garden</button>
+            <button class="tab-btn" data-cat="ac-double">AC Double</button>
+            <button class="tab-btn" data-cat="food">Food</button>
+            <button class="tab-btn" data-cat="amenities">Amenities</button>
+            <button class="tab-btn" data-cat="pool">Pool</button>
+          </div>
+        </div>
+
+        <!-- Close 'X' Button -->
+        <button class="collage-close-x" id="collageCloseX" aria-label="Close Collage">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scrollable Asymmetric Collage Area -->
+    <div class="collage-scroll-container" id="collageScrollContainer" data-lenis-prevent>
+      <div class="collage-intro-meta">
+        <span class="collage-count-badge" id="collageCountBadge">12 Photos</span>
+        <p class="collage-caption-text" id="collageCaptionText">Curated asymmetric visual journey of our tropical pool haven</p>
+      </div>
+
+      <!-- The Dynamic Asymmetric Collage Grid -->
+      <div class="asymmetric-collage-grid" id="asymmetricCollageGrid">
+        <!-- Injected dynamically by gallery.js with staggered upward push-in animation -->
+      </div>
+
+      <!-- Bottom return hint -->
+      <div class="collage-footer-actions">
+        <button class="return-showcase-btn" id="returnShowcaseBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Return to 3D Rotating Showcase</span>
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ==========================================================================
+       Full-Screen Image Lightbox (Clicking any collage image opens high-res modal)
+       ========================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-label="Image Zoom Preview">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-container">
+      <button class="lightbox-btn close" id="lightboxCloseBtn" aria-label="Close Lightbox">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <button class="lightbox-btn prev" id="lightboxPrevBtn" aria-label="Previous Image">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="lightbox-image-box">
+        <img class="lightbox-active-img" id="lightboxActiveImg" src="" alt="Full view image">
+        <div class="lightbox-caption-bar">
+          <span class="lightbox-category-name" id="lightboxCategoryName">POOL</span>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 10</span>
+        </div>
+      </div>
+
+      <button class="lightbox-btn next" id="lightboxNextBtn" aria-label="Next Image">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
+
+  <!-- JavaScript Files -->
+  <script src="script.js?v=1.6"></script>
+  <script src="gallery.js?v=2.3"></script>
+
+  <!-- Floating Contact Buttons (WhatsApp & Call) -->
+  <div class="floating-contact" aria-label="Quick contact options">
+    <a href="https://wa.me/919011087295?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20Sagar%20Tarang%20Beach%20Resort." target="_blank" rel="noopener noreferrer" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+        <path d="M12.031 2C6.496 2 2 6.485 2 12.01c0 1.997.591 3.864 1.616 5.441L2 22l4.707-1.577a9.98 9.98 0 0 0 5.324 1.543h.004c5.534 0 10.029-4.485 10.029-10.01 0-2.677-1.043-5.195-2.936-7.086A9.972 9.972 0 0 0 12.031 2zm0 18.283a8.27 8.27 0 0 1-4.223-1.153l-.303-.18-3.134 1.05.864-3.05-.198-.315a8.24 8.24 0 0 1-1.26-4.625c0-4.57 3.72-8.289 8.293-8.289 2.213 0 4.293.863 5.858 2.428a8.232 8.232 0 0 1 2.43 5.86c0 4.57-3.719 8.274-8.485 8.274zm4.542-6.195c-.249-.125-1.472-.726-1.7-.809-.228-.083-.395-.125-.561.125-.166.249-.644.809-.789.975-.145.166-.291.187-.54.062-.249-.125-1.051-.387-2.003-1.236-.74-.66-1.24-1.476-1.385-1.725-.145-.249-.015-.383.11-.507.112-.112.249-.291.374-.436.124-.145.166-.249.249-.415.083-.166.042-.312-.021-.436-.062-.125-.561-1.351-.769-1.85-.202-.486-.407-.42-.561-.428-.145-.008-.312-.01-.478-.01-.166 0-.436.062-.664.312-.229.249-.873.852-.873 2.078s.894 2.41 1.018 2.576c.125.166 1.758 2.684 4.258 3.764.595.257 1.06.41 1.423.525.597.19 1.141.163 1.571.099.479-.071 1.472-.602 1.68-1.184.208-.582.208-1.08.145-1.184-.062-.104-.228-.166-.477-.291z"/>
+      </svg>
+    </a>
+    <a href="tel:+919011087295" class="floating-btn floating-call" aria-label="Call Sagar Tarang Resort" title="Call Us">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+        <path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+      </svg>
+    </a>
+  </div>
+</body>
+
+</html>

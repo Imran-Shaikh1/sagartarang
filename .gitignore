@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env*
+!.env.example
+*.env
+messages.env
+.env.local
+
+# Private credentials
+config_key.txt
+login id pass.txt
+log in id pass.txt
+razorpay_test_api_keys_*.csv
+
+# Private documents
+/sagar tarang signed quotation.pdf
+/WEBSITE DEVELOPMENT QUOTATION_260619_154957 (2).pdf
+
+# Cache and logs
+.notifications_cache.json
+npm-debug.log*
+
+# System files
+.DS_Store
+
+# Private documents and personal records
+/razorpay_test_api_keys_*.csv
+/*QUOTATION*.pdf
+/*quotation*.pdf
+/assets/food/*.pdf
+
+# Accidentally saved external website files
+/assets/aboutus-2/IRCTC*
+
+# Personal documents
+/assets/food/*.pdf
+
+# Downloaded external website files
+/assets/aboutus-2/IRCTC*
