@@ -1092,6 +1092,7 @@ body {
         order: 6;
         z-index: 5;
         width: 100%;
+        min-width: 0;
         max-width: 480px;
         height: 320px;
         margin: 10px 0 25px 0;
@@ -1315,4 +1316,29 @@ body {
         width: 125px;
     }
 
+}
+
+@media (max-width: 768px) {
+    .plan-event-section {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 72px 20px;
+    }
+
+    .plan-event-content {
+        width: 100%;
+        max-width: 800px;
+        transform: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .events-page .nav-links {
+        box-shadow: none;
+    }
+
+    .events-page .nav-links.open {
+        box-shadow: -5px 0 25px rgba(0, 0, 0, 0.4);
+    }
 }
