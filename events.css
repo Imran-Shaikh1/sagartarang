@@ -1333,12 +1333,25 @@ body {
     }
 }
 
-@media (max-width: 900px) {
-    .events-page .nav-links {
-        box-shadow: none;
+@media (max-width: 768px) {
+    html,
+    body.events-page {
+        width: 100%;
+        max-width: 100%;
     }
 
-    .events-page .nav-links.open {
-        box-shadow: -5px 0 25px rgba(0, 0, 0, 0.4);
+    body.events-page {
+        width: 100vw;
+        min-width: 100vw;
+        max-width: 100vw;
+        overflow-x: hidden;
+    }
+
+    .navbar,
+    .events-hero,
+    .events-showcase,
+    .plan-event-section {
+        width: 100vw;
+        max-width: 100vw;
     }
 }

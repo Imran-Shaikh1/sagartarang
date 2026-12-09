@@ -4,7 +4,7 @@
   "description": "Sagar Tarang Resort Website",
   "main": "about-2.js",
   "scripts": {
-    "build": "python3 -m venv .venv && .venv/bin/python -m pip install --disable-pip-version-check --no-cache-dir -r requirements-build.txt && .venv/bin/python scripts/build_assets.py && .venv/bin/python scripts/build_vercel.py",
+    "build": "python3 -m venv .venv && .venv/bin/python -m pip install --disable-pip-version-check --no-cache-dir -r requirements-build.txt && .venv/bin/python scripts/build_assets.py",
     "optimize:media": "python3 scripts/optimize_media.py",
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"

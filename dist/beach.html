@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="assets/sagar-tarang-favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beach | Sagartarang Resort</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Jost:wght@300;400;500&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap"></noscript>
+    <link rel="stylesheet" href="style.min.css?v=2.0.4">
+</head>
+<body>
+
+    <section class="beach-page">
+
+    <div class="beach-header">
+        <h1 class="beach-title">BEACH</h1>
+        <p>Relax by the water and enjoy the serenity</p>
+    </div>
+
+    <div class="beach-gallery">
+
+        <img src="assets/optimized/beach/beach1.webp" alt="" width="2200" height="1238" srcset="assets/optimized/beach/beach1-600w.webp 600w, assets/optimized/beach/beach1-1100w.webp 1100w, assets/optimized/beach/beach1.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="eager" fetchpriority="high" decoding="sync">
+        <img src="assets/optimized/beach/beach2.webp" alt="" width="2200" height="1238" srcset="assets/optimized/beach/beach2-600w.webp 600w, assets/optimized/beach/beach2-1100w.webp 1100w, assets/optimized/beach/beach2.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+        <img src="assets/optimized/beach/beach3.webp" alt="" width="2048" height="1365" srcset="assets/optimized/beach/beach3-600w.webp 600w, assets/optimized/beach/beach3-1100w.webp 1100w, assets/optimized/beach/beach3.webp 2048w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+        <img src="assets/optimized/beach/beach4.webp" alt="" width="2200" height="1650" srcset="assets/optimized/beach/beach4-600w.webp 600w, assets/optimized/beach/beach4-1100w.webp 1100w, assets/optimized/beach/beach4.webp 2200w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async">
+
+    </div>
+
+</section>
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
+    <script>
+        const lenis = new Lenis({
+            duration: 1.2,
+            smoothWheel: true,
+            wheelMultiplier: 0.9,
+            touchMultiplier: 1.5
+        });
+
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+
+        requestAnimationFrame(raf);
+    </script>
+
+    <!-- Floating Contact Buttons (WhatsApp & Call) -->
+    <div class="floating-contact" aria-label="Quick contact options">
+        <a href="https://wa.me/919011087295?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20Sagar%20Tarang%20Beach%20Resort." target="_blank" rel="noopener noreferrer" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                <path d="M12.031 2C6.496 2 2 6.485 2 12.01c0 1.997.591 3.864 1.616 5.441L2 22l4.707-1.577a9.98 9.98 0 0 0 5.324 1.543h.004c5.534 0 10.029-4.485 10.029-10.01 0-2.677-1.043-5.195-2.936-7.086A9.972 9.972 0 0 0 12.031 2zm0 18.283a8.27 8.27 0 0 1-4.223-1.153l-.303-.18-3.134 1.05.864-3.05-.198-.315a8.24 8.24 0 0 1-1.26-4.625c0-4.57 3.72-8.289 8.293-8.289 2.213 0 4.293.863 5.858 2.428a8.232 8.232 0 0 1 2.43 5.86c0 4.57-3.719 8.274-8.485 8.274zm4.542-6.195c-.249-.125-1.472-.726-1.7-.809-.228-.083-.395-.125-.561.125-.166.249-.644.809-.789.975-.145.166-.291.187-.54.062-.249-.125-1.051-.387-2.003-1.236-.74-.66-1.24-1.476-1.385-1.725-.145-.249-.015-.383.11-.507.112-.112.249-.291.374-.436.124-.145.166-.249.249-.415.083-.166.042-.312-.021-.436-.062-.125-.561-1.351-.769-1.85-.202-.486-.407-.42-.561-.428-.145-.008-.312-.01-.478-.01-.166 0-.436.062-.664.312-.229.249-.873.852-.873 2.078s.894 2.41 1.018 2.576c.125.166 1.758 2.684 4.258 3.764.595.257 1.06.41 1.423.525.597.19 1.141.163 1.571.099.479-.071 1.472-.602 1.68-1.184.208-.582.208-1.08.145-1.184-.062-.104-.228-.166-.477-.291z"/>
+            </svg>
+        </a>
+        <a href="tel:+919011087295" class="floating-btn floating-call" aria-label="Call Sagar Tarang Resort" title="Call Us">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+        </a>
+    </div>
+</body>
+</html>
