@@ -1126,17 +1126,11 @@ body.events-page .nav-toggle.open span {
 .attraction-card:hover span {
     color: white
 }
-/* ==========================================================================
-   CONTROL FOOTER IMAGE BLACKNESS
-
-   0.45 = Balanced
-   0.65 = Dark
-   0.85 = Very dark
-   ========================================================================== */
 
 :root {
-    --footer-film-blackness: 0.45;
+    --footer-film-blackness: 0.45
 }
+
 .page-6 {
     position: relative;
     min-height: 100vh;
@@ -2467,4 +2461,8 @@ body.events-page .nav-toggle.open span {
     .youtube-video {
         border-radius: 10px
     }
+}
+
+.floating-contact {
+    flex-direction: row !important
 }
