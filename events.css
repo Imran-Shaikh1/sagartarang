@@ -452,10 +452,10 @@ body {
     bottom: 46%;
 
     display: grid;
-    grid-template-columns: 1fr auto 1.6fr;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: start;
 
-    column-gap: 8vw;
+    column-gap: clamp(1.5rem, 5vw, 5rem);
 
     z-index: 5;
 
@@ -481,7 +481,7 @@ body {
 
 /* RIGHT */
 .info-right {
-    text-align: left;
+    text-align: right;
 }
 
 /* =========================================
