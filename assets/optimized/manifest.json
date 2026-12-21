@@ -1829,25 +1829,19 @@
     {
       "source": "assets/aboutus-2/11.JPG",
       "url": "assets/optimized/aboutus-2/11.webp",
-      "width": 1464,
-      "height": 2200,
-      "originalWidth": 4024,
-      "originalHeight": 6048,
-      "originalBytes": 8978743,
-      "bytes": 97512,
+      "width": 1024,
+      "height": 683,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "originalBytes": 62532,
+      "bytes": 68474,
       "alpha": false,
       "variants": [
         {
           "url": "assets/optimized/aboutus-2/11-600w.webp",
           "width": 600,
-          "height": 902,
-          "bytes": 23640
-        },
-        {
-          "url": "assets/optimized/aboutus-2/11-1100w.webp",
-          "width": 1100,
-          "height": 1653,
-          "bytes": 52122
+          "height": 400,
+          "bytes": 26964
         }
       ]
     },
@@ -1879,25 +1873,19 @@
     {
       "source": "assets/aboutus-2/13.webp",
       "url": "assets/optimized/aboutus-2/13.webp",
-      "width": 2172,
-      "height": 724,
-      "originalWidth": 2172,
-      "originalHeight": 724,
-      "originalBytes": 154910,
-      "bytes": 168980,
+      "width": 900,
+      "height": 361,
+      "originalWidth": 900,
+      "originalHeight": 361,
+      "originalBytes": 39354,
+      "bytes": 28462,
       "alpha": false,
       "variants": [
         {
           "url": "assets/optimized/aboutus-2/13-600w.webp",
           "width": 600,
-          "height": 200,
-          "bytes": 16442
-        },
-        {
-          "url": "assets/optimized/aboutus-2/13-1100w.webp",
-          "width": 1100,
-          "height": 367,
-          "bytes": 48294
+          "height": 241,
+          "bytes": 11558
         }
       ]
     },
@@ -2663,6 +2651,6 @@
     "url": "fonts/font-1.woff2",
     "bytes": 16352
   },
-  "imageSourceBytes": 109428475,
-  "imageOptimizedBytes": 25969930
+  "imageSourceBytes": 100396708,
+  "imageOptimizedBytes": 25698398
 }
