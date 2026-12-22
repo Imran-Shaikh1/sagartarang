@@ -72,7 +72,6 @@ document.addEventListener('DOMContentLoaded', () => {
             'assets/optimized/Room Images/Garden Facing/IMG_9490.webp',
             'assets/optimized/Room Images/Garden Facing/IMG_9491.webp',
             'assets/optimized/Room Images/Garden Facing/IMG_9492.webp',
-            'assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/Bathroom-1.webp',
             'assets/optimized/GALLERY/ROOM IMAGES/Garden Facing/Bathroom-2.webp'
         ],
 
