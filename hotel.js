@@ -148,10 +148,6 @@ document.addEventListener("DOMContentLoaded", () => {
   function initScrollAnimation() {
     if (scrollTimeline) return;
 
-    // Unlock scrolling only after the entrance and its scroll triggers are ready.
-    body.style.overflowY = "auto";
-    lenis.start();
-
 
     scrollTimeline = gsap.timeline({
       scrollTrigger: {
@@ -161,7 +157,14 @@ document.addEventListener("DOMContentLoaded", () => {
         scrub: true,
 
         anticipatePin: 1,
-        invalidateOnRefresh: true
+        invalidateOnRefresh: true,
+        onUpdate: (trigger) => {
+          // If scrolling starts during the entrance, hand the door to the scroll sequence.
+          if (trigger.progress > 0 && isAnimating) {
+            gsap.killTweensOf(doorWrapper, "yPercent");
+            gsap.set(doorWrapper, { yPercent: 0 });
+          }
+        }
       }
     });
 
@@ -218,7 +221,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 1.30);
 
     if (sideChars.length > 0) {
-      scrollTimeline.to([...sideChars, ...sideDecorations], {
+      scrollTimeline.to(".door-side-text", {
         opacity: 0,
         ease: "none"
       }, 0.45);
@@ -618,8 +621,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function runRestaurantTransition() {
     if (isAnimating || isAnimated) return;
     isAnimating = true;
-    body.style.overflowY = "hidden";
-    lenis.stop();
+    // Set up scroll control immediately so the entrance never blocks the gate.
+    initScrollAnimation();
 
     // Create synchronized GSAP Timeline for Entrance
     const tl = gsap.timeline({
@@ -627,9 +630,7 @@ document.addEventListener("DOMContentLoaded", () => {
         isAnimating = false;
         isAnimated = true;
 
-        // Initialize scroll control after entrance animation completes
-        initScrollAnimation();
-        ScrollTrigger.refresh();
+
       }
     });
 
