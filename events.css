@@ -148,7 +148,7 @@ body {
 
     background: #7e5d43;
 
-    transform: translate(-50%, -50%) rotate(8deg);
+    transform: translate(-50%, -50%) rotate(8deg) scale(0.567);
     transform-origin: center center;
 
     z-index: 10;
@@ -1017,7 +1017,7 @@ body {
         position: relative;
         top: auto;
         left: auto;
-        transform: rotate(0deg);
+        transform: rotate(0deg) scale(0.6075);
         order: 2;
         z-index: 5;
         margin: 10px auto 25px auto;
