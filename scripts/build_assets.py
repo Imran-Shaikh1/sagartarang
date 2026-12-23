@@ -2,6 +2,7 @@
 """Minify first-party CSS and JavaScript while keeping source files intact."""
 
 from pathlib import Path
+from shutil import copy2
 
 from rcssmin import cssmin
 from rjsmin import jsmin
@@ -44,6 +45,10 @@ def build_group(files: tuple[str, ...], minifier) -> list[tuple[str, int, int]]:
 
 def main() -> None:
     results = build_group(CSS_FILES, cssmin) + build_group(JS_FILES, jsmin)
+    output = ROOT / "dist"
+    output.mkdir(exist_ok=True)
+    for name in ("inquiry.html", "inquiry.css", "inquiry.js"):
+        copy2(ROOT / name, output / name)
     for name, before, after in results:
         saved = before - after
         percent = (saved / before * 100) if before else 0

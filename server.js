@@ -28,6 +28,9 @@ const MIME_TYPES = {
 
 const server = http.createServer((req, res) => {
   // Route API endpoints
+  if (req.url.split('?')[0] === '/api/inquiry') {
+    return require('./api/inquiry')(req, res);
+  }
   if (req.url.startsWith('/api/notify')) {
     const notifyHandler = require('./api/notify');
     return notifyHandler(req, res);

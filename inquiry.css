@@ -1,0 +1,70 @@
+.inquiry-dialog,
+.inquiry-result {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #102531;
+  max-width: calc(100vw - 24px);
+}
+
+.inquiry-dialog::backdrop,
+.inquiry-result::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(8px);
+}
+
+.inquiry-dialog {
+  width: 580px;
+  max-height: 94vh;
+  overflow: visible;
+}
+
+.inquiry-dialog .booking-modal-content {
+  transform: none;
+  max-width: 100%;
+}
+
+.inquiry-dialog .carousel-viewport img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.inquiry-dialog .carousel-dot {
+  border: 0;
+  padding: 0;
+}
+
+.inquiry-dialog .flatpickr-wrapper {
+  width: 100%;
+}
+
+.inquiry-result {
+  width: 420px;
+  padding: 28px;
+  border-radius: 20px;
+  background: #FAF6EF;
+  text-align: center;
+}
+
+.inquiry-result h2 {
+  font-size: 1.5rem;
+  margin: 0 0 12px;
+}
+
+.inquiry-result strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.inquiry-result strong[hidden] {
+  display: none;
+}
+
+.inquiry-result p {
+  line-height: 1.55;
+  margin: 0 0 16px;
+}
