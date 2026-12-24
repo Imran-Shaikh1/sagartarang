@@ -46,6 +46,11 @@ body {
     }
 }
 
+/* Events page hero is light, so keep the desktop navigation readable from load. */
+body.events-page .nav-links a {
+    color: var(--color-ocean, #1B3A4B);
+}
+
 
 /* ================================
    HERO TITLE
